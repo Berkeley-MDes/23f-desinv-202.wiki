@@ -82,3 +82,8 @@ Once the network has been selected you will usually be prompted to enter a passw
 You should then connect. If you don't make sure you have the MAC for the device and haven't typoed the password.
 
 Your device should have instructions on how to connect it to wireless networks, if you have any difficulty you should refer back to that documentation. Our help desks can help you with account problems but we can't help you figure out how to make the connection. 
+
+## Other Reference Links
+[https://community.particle.io/t/photon-how-to-provide-new-wifi-credentials/19037/15](https://community.particle.io/t/photon-how-to-provide-new-wifi-credentials/19037/15)
+
+[http://patrick.ble.si/particle-manual-wifi-creds](http://patrick.ble.si/particle-manual-wifi-creds)
