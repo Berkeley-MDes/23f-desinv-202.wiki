@@ -33,7 +33,8 @@ void loop() {
 }
 ```
 
-We read the serial output in Terminal and use the info to register the device <br>
+We will read the serial output in Terminal and use the info to register the device <br>
+install Particle Command Line Interface (install instructions [here](https://docs.particle.io/getting-started/developer-tools/cli/)) <br>
 in Terminal: ```$ particle serial monitor``` connects to the Photon serial output
 
 ![ST_MacAddress_code_output](https://github.com/Berkeley-MDes/desinv-202/assets/33500510/ee92ed09-a6bd-49da-ba07-9827198e21ca)
