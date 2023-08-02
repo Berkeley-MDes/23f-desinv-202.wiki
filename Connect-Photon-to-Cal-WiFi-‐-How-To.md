@@ -51,3 +51,34 @@ Make sure you record the password that is generated, as you will not be able to 
 must set credentials: <br>
 
 [https://docs.particle.io/reference/device-os/firmware/#setcredentials-](https://docs.particle.io/reference/device-os/firmware/#setcredentials-)
+
+```
+// Connects to a network secured with WPA2 credentials.
+WiFi.setCredentials(ssid, password);
+WiFi.setCredentials("My_Router", "mypasswordishuge");
+
+//Annea:
+WiFi.setCredentials("Berkeley-IoT", "1*mQr8nK");  // MAC address 6c:0b:84:e5:c4:40
+
+//Pauline:
+WiFi.setCredentials("Berkeley-IoT", "%T,95hN5");  // MAC address 6c:0b:84:e5:c8:b1
+```
+
+
+[Working with Berkeley-IoT WiFi reference](https://berkeley.service-now.com/kb_view.do?sysparm_article=KB0014403)
+
+Connecting to Berkeley-IoT
+NOTE: If your device supports automatically changing the MAC address of the wireless interface (sometimes referred to as private MAC or MAC randomization) this feature must be disabled to use Berkeley-IoT.
+
+After you've created a password (also known as a pre-shared key) for your device following the instructions below you are ready to connect to the Berkeley-IoT network.
+
+There are hundreds of devices, if not thousands, that will work with Berkeley-IoT so it's not possible to describe how to connect each kind. The general process to connect is:
+
+Choose Wireless from the menu
+
+Either select Berkeley-IoT from the available list of networks, or have it search for available networks and then select it. If you don't see Berkeley-IoT in the list then you are not within range of the network and you can't join
+
+Once the network has been selected you will usually be prompted to enter a password or pre-shared key. That's where you enter the key you created on Berkeley Portal
+You should then connect. If you don't make sure you have the MAC for the device and haven't typoed the password.
+
+Your device should have instructions on how to connect it to wireless networks, if you have any difficulty you should refer back to that documentation. Our help desks can help you with account problems but we can't help you figure out how to make the connection. 
