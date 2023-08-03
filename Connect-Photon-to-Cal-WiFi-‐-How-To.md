@@ -107,3 +107,6 @@ https://docs.particle.io/tools/developer-tools/configure-wi-fi/
 
 Web Console for Photon:
 https://docs.particle.io/tools/doctor/
+
+## maybe - to use Enterprise (network, username, password)<br>
+https://docs.particle.io/getting-started/setup/wpa2-enterprise/
