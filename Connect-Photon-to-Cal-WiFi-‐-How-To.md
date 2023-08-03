@@ -9,7 +9,7 @@ This will return your device's MAC address which you can use to register your de
 Make sure you record the password that is generated, as you will not be able to see it again.
 
 reference: [getting started at Duke](https://colab.pages.oit.duke.edu/-/external-docs/-/jobs/31499/artifacts/_book/guides/photon.html) <br><br>
-******************************************************************************************************************* <br><br><br>
+****************************************************************************************************** <br><br><br>
 
 ## method 2  <br><br>
 In order to use Cal WiFi with our Photons we must register our device with the 
@@ -41,7 +41,7 @@ in Terminal: ```$ particle serial monitor``` connects to the Photon serial outpu
 
 Once you have the MAC address you can use it to register your device with the [Berkeley IoT Wi-Fi network](https://portal.berkeley.edu/wifi_access/devices) <br>
 Make sure you record the password that is generated, as you will not be able to see it again. <br><br>
-******************************************************************************************************************* <br><br><br><br><br>
+******************************************************************************************** <br><br><br><br><br>
 
 ## Connecting to Wifi 
 
