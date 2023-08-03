@@ -43,12 +43,19 @@ Once you have the MAC address you can use it to register your device with the [B
 Make sure you record the password that is generated, as you will not be able to see it again. <br><br>
 ******************************************************************************************************************* <br><br><br><br><br>
 
-
-
-
 ## Connecting to Wifi 
 
-must set credentials: <br>
+## method 1 <br><br>
+Re-set up photon as if the first time: https://setup.particle.io/?family=photon&device=photon
+  - update OS
+  - add product
+  - name device
+  - enter WiFi network and password
+
+
+********************************************************************************************
+
+set credentials in code: <br>
 
 [https://docs.particle.io/reference/device-os/firmware/#setcredentials-](https://docs.particle.io/reference/device-os/firmware/#setcredentials-)
 
@@ -64,6 +71,7 @@ WiFi.setCredentials("Berkeley-IoT", "1*mQr8nK");  // MAC address 6c:0b:84:e5:c4:
 WiFi.setCredentials("Berkeley-IoT", "%T,95hN5");  // MAC address 6c:0b:84:e5:c8:b1
 ```
 
+<br><br>
 
 [Working with Berkeley-IoT WiFi reference](https://berkeley.service-now.com/kb_view.do?sysparm_article=KB0014403)
 
@@ -91,3 +99,11 @@ http://patrick.ble.si/particle-manual-wifi-creds
 https://docs.particle.io/reference/device-os/api/wifi/setcredentials/
 
 https://docs.particle.io/troubleshooting/led/photon/#looking-for-internet
+
+
+## 
+Web Console for Photon2:
+https://docs.particle.io/tools/developer-tools/configure-wi-fi/
+
+Web Console for Photon:
+https://docs.particle.io/tools/doctor/
