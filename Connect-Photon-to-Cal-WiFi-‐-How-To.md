@@ -1,4 +1,4 @@
-## method 1  <br> <br>
+## method 1  (worked 1 of 3 times) <br> <br> 
 In order to use Cal WiFi with our Photons we must register our device with the 
 [Berkeley IoT Wi-Fi network](https://portal.berkeley.edu/wifi_access/devices) <br><br>
 In order to register the device we must first obtain the MAC address of our device
@@ -11,7 +11,7 @@ Make sure you record the password that is generated, as you will not be able to 
 reference: [getting started at Duke](https://colab.pages.oit.duke.edu/-/external-docs/-/jobs/31499/artifacts/_book/guides/photon.html) <br><br>
 ****************************************************************************************************** <br><br><br>
 
-## method 2  <br><br>
+## method 2  (worked 2 of 2 times)<br><br>
 In order to use Cal WiFi with our Photons we must register our device with the 
 [Berkeley IoT Wi-Fi network](https://portal.berkeley.edu/wifi_access/devices) <br><br>
 
@@ -45,7 +45,7 @@ Make sure you record the password that is generated, as you will not be able to 
 
 ## Connecting to Wifi 
 
-## method 1 <br><br>
+## method 1 (worked 1 of 1 times) <br><br>
 Re-set up photon as if the first time: https://setup.particle.io/?family=photon&device=photon
   - update OS
   - add product
