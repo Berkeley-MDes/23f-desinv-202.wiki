@@ -89,3 +89,5 @@ https://community.particle.io/t/photon-how-to-provide-new-wifi-credentials/19037
 http://patrick.ble.si/particle-manual-wifi-creds
 
 https://docs.particle.io/reference/device-os/api/wifi/setcredentials/
+
+https://docs.particle.io/troubleshooting/led/photon/#looking-for-internet
