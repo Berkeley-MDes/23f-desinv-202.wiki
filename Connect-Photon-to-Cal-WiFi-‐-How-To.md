@@ -46,17 +46,8 @@ Make sure you record the password that is generated, as you will not be able to 
 
 ## Connecting to Wifi 
 
-## method 1 (worked 3 of 3 times) <br><br>
-Re-set up photon as if the first time: https://setup.particle.io/?family=photon&device=photon <br>
-This is NOT a good option as it erases all stored Wifi locations from memory <br>
-  - update OS
-  - add product
-  - name device
-  - enter WiFi network and password
-
-******************************************************************************************** <br> <br>
-
-## method 1 (worked 1 of 1 times - must check if Berkey-IoT credentials work on campus) 
+## method 1 (worked 1 of 1 times) <br> 
+- (must check if Berkey-IoT credentials work on campus) 
 
 set credentials in code: 
 
@@ -69,20 +60,20 @@ SYSTEM_MODE(SEMI_AUTOMATIC);
 
 void setup() {
     Serial.begin();
-    Serial.println("hello, beginning"); delay(1000);
-  WiFi.on();    Serial.println("WiFi ON"); delay(1000);
-  WiFi.disconnect();    Serial.println("WiFi disconnect"); delay(1000);
-  //WiFi.clearCredentials();
-  WiFi.setCredentials("SparkleMotion2", "SparkleMotion");   Serial.println("setCred: SparkleMotion"); delay(1000);
-  WiFi.setCredentials("Berkeley-IoT", "1*mQr8nK"); // Annea (Sudhu's photon #1)
-    Serial.println("setCred: Berkeley-IoT"); delay(1000);
-  //WiFi.setCredentials("Berkeley-IoT", "%T,95hN5"); // Pauline (Sudhu's photon #2)
-  WiFi.connect(); Serial.println("WiFi connect"); delay(1000);
-  waitUntil(WiFi.ready); Serial.println("WiFi ready"); delay(1000);
-  Particle.connect(); Serial.println("Particle connect"); delay(1000);
+  WiFi.on();    
+  WiFi.disconnect();    
+  //WiFi.clearCredentials();  // suggest not using this line in case something fails, best to keep old WiFi locations in memory
+  WiFi.setCredentials("network", "password");   // network #1 
+  // WiFi.setCredentials("network", "password");   // network #2
+  // WiFi.setCredentials("network", "password");   // network #3 
+  // WiFi.setCredentials("network", "password");   // network #4 
+  // WiFi.setCredentials("network", "password");   // network #5 <- maximum stored
+
+  WiFi.connect(); ;     //connect to WiFi
+  waitUntil(WiFi.ready); 
+  Particle.connect();  //connect to cloud
   
-  Serial.println("...");
-  Serial.println("We did it!!!");
+  Serial.println("did it!!!");
 
   // Rest of setup code goes here
 }
@@ -93,6 +84,18 @@ void loop() {
 ```
 
 ******************************************************************************************** <br> <br>
+
+
+## method 2 (worked 3 of 3 times <- but is not a robust solution) <br><br>
+Re-set up photon as if the first time: https://setup.particle.io/?family=photon&device=photon <br>
+This is NOT a good option as it erases all stored Wifi locations from memory <br>
+  - update OS
+  - add product
+  - name device
+  - enter WiFi network and password
+
+******************************************************************************************** <br> <br>
+
 
 
 ******************************************************************************************** <br> 
