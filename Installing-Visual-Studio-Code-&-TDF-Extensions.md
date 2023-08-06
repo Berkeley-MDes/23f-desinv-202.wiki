@@ -15,7 +15,7 @@ You can start developing code for the particle in VS code, as well as using the 
 
 ## Optional extras
 
-### If you're interested, you can optionally install these other extensions:
+If you're interested, you can optionally install these other extensions:
 
 #### Github Copilot
 
