@@ -1,24 +1,22 @@
-## method 1  (worked 1 of 3 times) <br> <br> 
+## method 1  (worked 1 of 3 times) 
 In order to use Cal WiFi with our Photons we must register our device with the 
-[Berkeley IoT Wi-Fi network](https://portal.berkeley.edu/wifi_access/devices) <br><br>
+[Berkeley IoT Wi-Fi network](https://portal.berkeley.edu/wifi_access/devices) 
 In order to register the device we must first obtain the MAC address of our device
 
 install Particle Command Line Interface (install instructions [here](https://docs.particle.io/getting-started/developer-tools/cli/)) <br>
-in Terminal, type: ```$ particle serial mac``` <br> <br>
-This will return your device's MAC address which you can use to register your device with the [Berkeley IoT Wi-Fi network](https://portal.berkeley.edu/wifi_access/devices). <br>
+in Terminal, type: ```$ particle serial mac```
+This will return your device's MAC address which you can use to register your device with the [Berkeley IoT Wi-Fi network](https://portal.berkeley.edu/wifi_access/devices). 
 Make sure you record the password that is generated, as you will not be able to see it again.
 
 reference: [getting started at Duke](https://colab.pages.oit.duke.edu/-/external-docs/-/jobs/31499/artifacts/_book/guides/photon.html) 
+
 ---
 
+## method 2  (worked 2 of 2 times)
 
-## method 2  (worked 2 of 2 times)<br><br>
-In order to use Cal WiFi with our Photons we must register our device with the 
-[Berkeley IoT Wi-Fi network](https://portal.berkeley.edu/wifi_access/devices) <br><br>
-
-In order to register the device we must first obtain the MAC address of our device <br><br>
-
-The code (st-macaddress.ino) asks the device to print (to serial) its own MAC address. 
+* In order to use Cal WiFi with our Photons we must register our device with the [Berkeley IoT Wi-Fi network](https://portal.berkeley.edu/wifi_access/devices)
+* In order to register the device we must first obtain the MAC address of our device 
+* The code (st-macaddress.ino) asks the device to print (to serial) its own MAC address:
 
 ```
 void setup() {
@@ -34,9 +32,10 @@ void loop() {
 }
 ```
 
-We will read the serial output in Terminal and use the info to register the device <br>
-install Particle Command Line Interface (install instructions [here](https://docs.particle.io/getting-started/developer-tools/cli/)) <br>
-in Terminal: `$ particle serial monitor` connects to the Photon serial output
+We will read the serial output in Terminal and use the info to register the device 
+
+* install Particle Command Line Interface (install instructions [here](https://docs.particle.io/getting-started/developer-tools/cli/)) 
+* in Terminal: `$ particle serial monitor` connects to the Photon serial output
 
 ![ST_MacAddress_code_output](https://github.com/Berkeley-MDes/desinv-202/assets/33500510/ee92ed09-a6bd-49da-ba07-9827198e21ca)
 
@@ -47,7 +46,8 @@ Make sure you record the password that is generated, as you will not be able to 
 
 ## Connecting to Wifi 
 
-## method 1 (worked 1 of 1 times) 
+### method 1 (worked 1 of 1 times) 
+
 - (must check if Berkey-IoT credentials work on campus) 
 
 set credentials in code: 
@@ -87,13 +87,15 @@ void loop() {
 ---
 
 
-## method 2 (worked 3 of 3 times <- but is not a robust solution) <br><br>
-Re-set up photon as if the first time: https://setup.particle.io/?family=photon&device=photon <br>
-This is NOT a good option as it erases all stored Wifi locations from memory <br>
-  - update OS
-  - add product
-  - name device
-  - enter WiFi network and password
+## method 3 (worked 3 of 3 times <- but is not a robust solution)
+
+Re-set up photon as if the first time: https://setup.particle.io/?family=photon&device=photon 
+This is NOT a good option as it erases all stored Wifi locations from memory 
+
+* update OS
+* add product
+* name device
+* enter WiFi network and password
 
 ---
 
