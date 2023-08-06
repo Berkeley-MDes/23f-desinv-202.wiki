@@ -40,8 +40,9 @@ in Terminal: `$ particle serial monitor` connects to the Photon serial output
 
 ![ST_MacAddress_code_output](https://github.com/Berkeley-MDes/desinv-202/assets/33500510/ee92ed09-a6bd-49da-ba07-9827198e21ca)
 
-Once you have the MAC address you can use it to register your device with the [Berkeley IoT Wi-Fi network](https://portal.berkeley.edu/wifi_access/devices) <br>
-Make sure you record the password that is generated, as you will not be able to see it again. <br><br>
+Once you have the MAC address you can use it to register your device with the [Berkeley IoT Wi-Fi network](https://portal.berkeley.edu/wifi_access/devices) 
+Make sure you record the password that is generated, as you will not be able to see it again.
+
 ---
 
 ## Connecting to Wifi 
