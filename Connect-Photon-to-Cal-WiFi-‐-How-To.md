@@ -56,7 +56,7 @@ This is NOT a good option as it erases all stored Wifi locations from memory
 
 # Find MAC Address
 
-## Find MAC Address- method 1  (worked 1 of 3 times) 
+## Find MAC Address - method 1  (worked 1 of 3 times) 
 In order to use Cal WiFi with our Photons we must register our device with the 
 [Berkeley IoT Wi-Fi network](https://portal.berkeley.edu/wifi_access/devices) 
 In order to register the device we must first obtain the MAC address of our device
@@ -102,7 +102,7 @@ Make sure you record the password that is generated, as you will not be able to 
 
 ---
 
-## Find MAC Address - method 2: via VS Code terminal () 
+## Find MAC Address - method 3: via VS Code terminal () 
 
 * log into eduroam on computer
 * connect particle via usb to computer
@@ -112,7 +112,7 @@ Make sure you record the password that is generated, as you will not be able to 
 
 ---
 
-## method 4: via PUTTY
+## Find MAC Address - method 4: via PUTTY
 
 The device needs to be in 'listening mode', which is flashing blue. 
 
