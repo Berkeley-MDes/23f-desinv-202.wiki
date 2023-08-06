@@ -46,13 +46,54 @@ Make sure you record the password that is generated, as you will not be able to 
 
 ## Connecting to Wifi 
 
-## method 1 (worked 1 of 1 times) <br><br>
-Re-set up photon as if the first time: https://setup.particle.io/?family=photon&device=photon
+## method 1 (worked 3 of 3 times) <br><br>
+Re-set up photon as if the first time: https://setup.particle.io/?family=photon&device=photon <br>
+This is NOT a good option as it erases all stored Wifi locations from memory <br>
   - update OS
   - add product
   - name device
   - enter WiFi network and password
+
 ******************************************************************************************** <br> <br>
+
+## method 1 (worked 1 of 1 times - must check if Berkey-IoT credentials work on campus) 
+
+set credentials in code: 
+
+Must be flashed when ALREADY connected to a WiFi network (<-gotcha!)
+
+```
+// from : http://patrick.ble.si/particle-manual-wifi-creds
+
+SYSTEM_MODE(SEMI_AUTOMATIC);
+
+void setup() {
+    Serial.begin();
+    Serial.println("hello, beginning"); delay(1000);
+  WiFi.on();    Serial.println("WiFi ON"); delay(1000);
+  WiFi.disconnect();    Serial.println("WiFi disconnect"); delay(1000);
+  //WiFi.clearCredentials();
+  WiFi.setCredentials("SparkleMotion2", "SparkleMotion");   Serial.println("setCred: SparkleMotion"); delay(1000);
+  WiFi.setCredentials("Berkeley-IoT", "1*mQr8nK"); // Annea (Sudhu's photon #1)
+    Serial.println("setCred: Berkeley-IoT"); delay(1000);
+  //WiFi.setCredentials("Berkeley-IoT", "%T,95hN5"); // Pauline (Sudhu's photon #2)
+  WiFi.connect(); Serial.println("WiFi connect"); delay(1000);
+  waitUntil(WiFi.ready); Serial.println("WiFi ready"); delay(1000);
+  Particle.connect(); Serial.println("Particle connect"); delay(1000);
+  
+  Serial.println("...");
+  Serial.println("We did it!!!");
+
+  // Rest of setup code goes here
+}
+
+void loop() {
+  // Do more stuff here
+}
+```
+
+******************************************************************************************** <br> <br>
+
 
 ******************************************************************************************** <br> 
 # reference links and workspace below:
