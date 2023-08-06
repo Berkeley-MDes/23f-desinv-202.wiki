@@ -114,11 +114,11 @@ Make sure you record the password that is generated, as you will not be able to 
 
 ## Find MAC Address - method 4: via PUTTY
 
-The device needs to be in 'listening mode', which is flashing blue. 
+* The device needs to be in 'listening mode', which is flashing blue. 
 
-To put your device in [Listening Mode](https://docs.particle.io/troubleshooting/led/photon/#listening-mode), hold the SETUP button for three seconds, until the RGB LED begins blinking blue.
+* To put your device in [Listening Mode](https://docs.particle.io/troubleshooting/led/photon/#listening-mode), hold the SETUP button for three seconds, until the RGB LED begins blinking blue.
 
-Use Putty (or whatever) to connect to the device via serial port and type 'm'. 
+* Use Putty (or whatever) to connect to the device via serial port and type 'm'. 
 
 
 ---
