@@ -46,7 +46,7 @@ Make sure you record the password that is generated, as you will not be able to 
 
 ## Connecting to Wifi 
 
-## method 1 (worked 1 of 1 times) <br> 
+## method 1 (worked 1 of 1 times) 
 - (must check if Berkey-IoT credentials work on campus) 
 
 set credentials in code: 
@@ -96,12 +96,18 @@ This is NOT a good option as it erases all stored Wifi locations from memory <br
 
 ******************************************************************************************** <br> <br>
 
+## method 3: via VS Code terminal () 
 
+log into eduroam
+connect particle via usb to computer
+Open up VS Code
+click on terminal from the particle workbench
+type `particle serial mac`
 
 ******************************************************************************************** <br> 
 # reference links and workspace below:
 ******************************************************************************************** <br> <br>
-set credentials in code: <br>
+set credentials in code: 
 
 [https://docs.particle.io/reference/device-os/firmware/#setcredentials-](https://docs.particle.io/reference/device-os/firmware/#setcredentials-)
 
@@ -117,7 +123,6 @@ WiFi.setCredentials("Berkeley-IoT", "1*mQr8nK");  // MAC address 6c:0b:84:e5:c4:
 WiFi.setCredentials("Berkeley-IoT", "%T,95hN5");  // MAC address 6c:0b:84:e5:c8:b1
 ```
 
-<br><br>
 
 [Working with Berkeley-IoT WiFi reference](https://berkeley.service-now.com/kb_view.do?sysparm_article=KB0014403)
 
