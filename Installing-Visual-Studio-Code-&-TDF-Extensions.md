@@ -1,4 +1,4 @@
-# Instructions for getting the TDF baseline VS Code installation up and running:
+## Instructions for getting the TDF baseline VS Code installation up and running:
 
 1. download VS Code from [this link](https://code.visualstudio.com/Download) after matching your operating system to the download option.
 1. install via the installer prompts, and if applicable, drag the application to your Applications folder
@@ -13,24 +13,24 @@ You can start developing code for the particle in VS code, as well as using the 
 
 ---
 
-# Optional extras
+## Optional extras
 
-## If you're interested, you can optionally install these other extensions:
+### If you're interested, you can optionally install these other extensions:
 
-### Github Copilot
+#### Github Copilot
 
 1. In VS Code, locate the `Extensions` panel
 1. search for and install "Github Copilot" (assist your coding tasks in VS Code via pair programming)
 1. follow [these instructions](https://docs.github.com/en/copilot/getting-started-with-github-copilot) to authenticate Copilot and link your Github environment in VS Code.  Note:  you may need to request an EDU version of the software in order to link it with Github, which involves you having a Github Account, uploading your EDU documents to proove your status as a student, and receiving a verification via email that Copilot has been authorized to be used in your account.  Github walks studnets through this process [here](https://education.github.com/benefits?type=student).  *note to teachers: update the URL to query 'teacher' instead of student*
 1. once you have authenticated the installation between Github and VS Code, you can attempt your first coding suggestion by navigating [here](https://docs.github.com/en/copilot/getting-started-with-github-copilot#seeing-your-first-suggestion-2).
 
-### p5js (Proce55ing)
+#### p5js (Proce55ing)
 
 1. In VS Code, locate the `Extensions` panel
 1. search for and install "p5.vscode" (JS-based programming environment for interactive visual prototyping)
 1. after installation, click on the `DETAILS` tab and follow the instructions on creating your first test project.
 
-### Unity
+#### Unity
 
 1. In VS Code, locate the `Extensions` panel
 1. search for and install "Unity" (AR/VR environment)
