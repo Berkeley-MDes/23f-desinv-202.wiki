@@ -114,6 +114,10 @@ Make sure you record the password that is generated, as you will not be able to 
 
 ## method 4: via PUTTY
 
+The device needs to be in 'listening mode', which is flashing blue.
+
+Use Putty (or whatever) to connect to the device via serial port and type 'm'. 
+
 ---
 
 # reference links and workspace below:
