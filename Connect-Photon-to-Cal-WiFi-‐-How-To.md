@@ -41,7 +41,7 @@ void loop() {
 ---
 
 
-## Connect to Wifi - method 2 (worked 3 of 3 times <- but is not a robust solution)
+### Connect to Wifi - method 2 (worked 3 of 3 times <- but is not a robust solution)
 
 Re-set up photon as if the first time: https://setup.particle.io/?family=photon&device=photon 
 
