@@ -104,7 +104,7 @@ This is NOT a good option as it erases all stored Wifi locations from memory
 * log into eduroam
 * connect particle via usb to computer
 * Open up VS Code
-* click on terminal from the particle workbench
+* click on terminal (`Launch CLI` button) from the particle workbench
 * type `particle serial mac`
 
 ---
