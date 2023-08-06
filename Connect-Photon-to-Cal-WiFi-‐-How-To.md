@@ -1,4 +1,3 @@
----
 ## method 1  (worked 1 of 3 times) <br> <br> 
 In order to use Cal WiFi with our Photons we must register our device with the 
 [Berkeley IoT Wi-Fi network](https://portal.berkeley.edu/wifi_access/devices) <br><br>
