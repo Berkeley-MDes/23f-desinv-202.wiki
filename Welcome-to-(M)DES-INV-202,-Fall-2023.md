@@ -1,4 +1,4 @@
-# Welcome to the desinv-202 wiki!
+# The desinv-202 wiki!
 
 This semester we'll be covering a broad range of topics, including design thinking and communication, prototyping in both virtual and physical spaces, how to collaborate in teams, and how to develop new tools and considerations using emergent technologies.  Your MDes cohort is comprised of an incredible group of people from a diverse range of backgrounds.  We are very excited to see what you do as the semester progresses.  
 
