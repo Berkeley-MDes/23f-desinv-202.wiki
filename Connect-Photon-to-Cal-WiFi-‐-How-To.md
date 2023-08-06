@@ -42,7 +42,7 @@ in Terminal: `$ particle serial monitor` connects to the Photon serial output
 
 Once you have the MAC address you can use it to register your device with the [Berkeley IoT Wi-Fi network](https://portal.berkeley.edu/wifi_access/devices) <br>
 Make sure you record the password that is generated, as you will not be able to see it again. <br><br>
-******************************************************************************************** <br><br><br><br><br>
+---
 
 ## Connecting to Wifi 
 
@@ -83,7 +83,7 @@ void loop() {
 }
 ```
 
-******************************************************************************************** <br> <br>
+---
 
 
 ## method 2 (worked 3 of 3 times <- but is not a robust solution) <br><br>
@@ -94,19 +94,25 @@ This is NOT a good option as it erases all stored Wifi locations from memory <br
   - name device
   - enter WiFi network and password
 
-******************************************************************************************** <br> <br>
+---
 
 ## method 3: via VS Code terminal () 
 
-log into eduroam
-connect particle via usb to computer
-Open up VS Code
-click on terminal from the particle workbench
-type `particle serial mac`
+* log into eduroam
+* connect particle via usb to computer
+* Open up VS Code
+* click on terminal from the particle workbench
+* type `particle serial mac`
 
-******************************************************************************************** <br> 
+---
+
+## method 4: via PUTTY
+
+---
+
 # reference links and workspace below:
-******************************************************************************************** <br> <br>
+---
+
 set credentials in code: 
 
 [https://docs.particle.io/reference/device-os/firmware/#setcredentials-](https://docs.particle.io/reference/device-os/firmware/#setcredentials-)
