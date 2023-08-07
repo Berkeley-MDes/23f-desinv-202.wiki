@@ -1,4 +1,7 @@
-_This documentation assumes you have installed the basic MDes TDF dev environment.  If you have not done this yet, please follow the instructions found [here](https://github.com/Berkeley-MDes/desinv-202/wiki/Installing-VS-Code-&-TDF-Extensions)_
+## _This documentation assumes a few things:_
+
+1. you have installed the basic MDes TDF dev environment.  If you have not done this yet, please follow the instructions found [here](https://github.com/Berkeley-MDes/desinv-202/wiki/Installing-VS-Code-&-TDF-Extensions)
+1. you are on the `eduroam` network via your calnet ID
 
 ### Initial physical setup 
 
@@ -25,7 +28,7 @@ _This documentation assumes you have installed the basic MDes TDF dev environmen
 1. type 'm' to request the mac address
 1. copy the MAC address that is returned via the serial stream 
 
-### WiFi setup
+### Campus WiFi setup
 
 1. log on to eduroam with your calnet ID
 1. navigate to [this page](https://portal.berkeley.edu/people/wifi_access) 
@@ -34,6 +37,17 @@ _This documentation assumes you have installed the basic MDes TDF dev environmen
 1. enter in the MAC address you copied in the earlier steps
 1. issue the device a name
 1. copy your password somewhere safe so that you will remember it
+
+### Get your device on the IoT network
+
+1. go back to VS code
+1. open the particle workbench
+1. click on terminal
+1. type `particle serial wifi`
+1. when prompted to look for networks, "say yes" by typing 'y' and `enter`
+1. use your up/down arrow keys to select, navigating to the `Berkeley-IoT` network, and hit `enter` (note: there may be duplicates; you can just choose one)
+1. when prompted to detect the security type, "say yet" by typing 'y' and `enter`
+1. 
 
 You're all set!
 Your device is now configured and registered with the Berkeley IoT network and is ready to operate.  :)
