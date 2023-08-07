@@ -31,7 +31,7 @@ _This documentation assumes you have installed the basic MDes TDF dev environmen
 1. navigate to [this page](https://portal.berkeley.edu/people/wifi_access) 
 1. under "Berkeley-IoT Wi-Fi Network Devices" click on `Manage devices`
 1. click `Create New`
-1. enter in the Mac Address you copied in the earlier steps
+1. enter in the MAC address you copied in the earlier steps
 1. issue the device a name
 1. copy your password somewhere safe so that you will remember it
 
