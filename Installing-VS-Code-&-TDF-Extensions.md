@@ -1,7 +1,7 @@
 ## Instructions for getting the TDF baseline VS Code installation up and running:
 
 1. download VS Code from [this link](https://code.visualstudio.com/Download) after matching your operating system to the download option.
-1. install via the installer prompts, and if applicable, drag the application to your Applications folder
+1. Extract the installer and run.  If applicable, drag the application to your Applications folder
 1. open the application
 1. click on `Extensions` (either click on the 5th icon down in the lefthand sidebar or use the command-shift-x or control-shift-x) to explose the extensions panel
 1. in the `Extensions` search field, search for Particle's "Workbench" extension (there are a few; install the one labeled "Extension pack for the Particle Workbench"), and install it
