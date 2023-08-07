@@ -6,7 +6,7 @@
 ### Initial physical setup 
 
 1. connect your Photon 2 device to your computer via usb (you may need a dongle if you have a usb-c port)
-1. the status LED should be flashing blue (wifi listening mode)
+1. the status LED should be flashing blue (Wi-Fi listening mode)
 1. if it is not, put the device in listening mode by holding the `MODE` button for between 3-10 seconds 
 <br><br><img width="200" alt="photon2-rendering" src="https://github.com/Berkeley-MDes/desinv-202/assets/2237372/22a9020d-dbc8-430e-98e1-222c7d7f6b7f">
 
@@ -28,7 +28,7 @@
 1. type 'm' to request the mac address
 1. copy the MAC address that is returned via the serial stream 
 
-### Campus WiFi setup
+### Campus Wi-Fi setup
 
 1. log on to eduroam with your calnet ID
 1. navigate to [this page](https://portal.berkeley.edu/people/wifi_access) 
@@ -47,8 +47,8 @@
 1. type `particle serial wifi`
 1. when prompted to look for networks, "say yes" by typing 'y' and `enter`
 1. use your up/down arrow keys to select, navigating to the `Berkeley-IoT` network, and hit `enter` (note: there may be duplicates; you can just choose one)
-1. when prompted to detect the security type, "say yet" by typing 'y' and hit `enter`
-1. when prompted to enter your device's IoT password, type it in and hit `enter`
+1. when prompted to detect the security type, "say yes" by typing 'y' and hit `enter`
+1. when prompted to enter your device's IoT password, type it in and hit `enter` (this is the password generated in the above section labeled "Campus Wi-Fi setup")
 
 You're all set!
 Your device is now configured and registered with the Berkeley IoT network and is ready to operate.  :)
