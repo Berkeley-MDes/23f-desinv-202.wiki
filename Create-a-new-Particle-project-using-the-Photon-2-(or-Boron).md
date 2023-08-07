@@ -14,7 +14,7 @@ Project setup:
 Compiling / Flashing:
 
 <img width="257" alt="Screen Shot 2023-08-07 at 10 23 01 AM" src="https://github.com/Berkeley-MDes/desinv-202/assets/2237372/818081de-8842-434a-b1d9-7cabc91ca61b">
-</br>
+<br/>
 
 1. locate the verify icon (checkmark) at the top right of the screen
 1. click on "verify" to verify that the code has no errors
