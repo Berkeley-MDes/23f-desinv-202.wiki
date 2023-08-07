@@ -42,12 +42,13 @@
 
 1. go back to VS code
 1. open the particle workbench
-1. click on terminal
+1. disable serial monitor
+1. click on terminal tab
 1. type `particle serial wifi`
 1. when prompted to look for networks, "say yes" by typing 'y' and `enter`
 1. use your up/down arrow keys to select, navigating to the `Berkeley-IoT` network, and hit `enter` (note: there may be duplicates; you can just choose one)
-1. when prompted to detect the security type, "say yet" by typing 'y' and `enter`
-1. 
+1. when prompted to detect the security type, "say yet" by typing 'y' and hit `enter`
+1. when prompted to enter your device's IoT password, type it in and hit `enter`
 
 You're all set!
 Your device is now configured and registered with the Berkeley IoT network and is ready to operate.  :)
