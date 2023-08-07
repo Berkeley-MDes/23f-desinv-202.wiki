@@ -23,7 +23,7 @@ _This documentation assumes you have installed the basic MDes TDF dev environmen
 1. click "start monitoring"
 1. your keyboard input will now be captured and sent to the device via usb serial
 1. type 'm' to request the mac address
-1. copy the mac address that is returned via the serial stream 
+1. copy the MAC address that is returned via the serial stream 
 
 ### WiFi setup
 
