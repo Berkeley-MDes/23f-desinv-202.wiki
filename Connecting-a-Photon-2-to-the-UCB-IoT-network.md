@@ -1,7 +1,7 @@
 ## _This documentation assumes a few things:_
 
 1. you have installed the basic MDes TDF dev environment.  If you have not done this yet, please follow the instructions found [here](https://github.com/Berkeley-MDes/desinv-202/wiki/Installing-VS-Code-&-TDF-Extensions)
-1. you are on the `eduroam` network via your calnet ID
+1. you are able to log onto the `eduroam` network via your calnet ID credentials
 
 ### Initial physical setup 
 
