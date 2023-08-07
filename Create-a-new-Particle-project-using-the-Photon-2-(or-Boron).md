@@ -1,4 +1,4 @@
-Project setup:
+### Project setup:
 
 1. open up VS Code
 1. type command-shift-p
@@ -11,7 +11,7 @@ Project setup:
 1. using the explorer panel, open up the `/src` directory to expose the contents of the `.ino` file, and select it
 1. edit your `.ino` file 
 
-Compiling / Flashing:
+### Compiling / Flashing:
 
 <img width="257" alt="Screen Shot 2023-08-07 at 10 23 01 AM" src="https://github.com/Berkeley-MDes/desinv-202/assets/2237372/818081de-8842-434a-b1d9-7cabc91ca61b"><br>
 
