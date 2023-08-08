@@ -4,6 +4,11 @@
 
 - [past mDes student projects](https://jacobsinstitute.berkeley.edu/student-projects/)
 
+### On and around campus
+
+- [Fabrication shop](https://ced.berkeley.edu/resources/fabrication-materials/fabrication-shop)
+- [Citrus Invention Lab](https://invent.citris-uc.org/)
+
 ### Emergent technologies
 
 - [Flux](https://www.flux.ai/p)
