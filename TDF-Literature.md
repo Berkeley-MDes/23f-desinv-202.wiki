@@ -7,6 +7,7 @@ Design
 Hardware 
 
 - [The Hardware Hacker](https://nostarch.com/hardwarehackerpaperback)
+- [The Secret Life of Pots](http://www.geofex.com/article_folders/potsecrets/potscret.htm)
 
 ---
 
