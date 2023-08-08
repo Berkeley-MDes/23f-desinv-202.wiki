@@ -5,6 +5,7 @@ Design
 - [Thinking in Systems: A Primer](https://donellameadows.org/systems-thinking-book-sale/)
 - [Closing the Loop: Systems Thinking for Designers](https://rosenfeldmedia.com/books/systems-thinking-for-designers/)
 - [The Architecture Machine: Toward a More Human Environment](https://direct.mit.edu/books/oa-monograph/5049/The-Architecture-MachineToward-a-More-Human)
+- [Value Sensitive Design: Shaping Technology with Moral Imagination](https://mitpress.mit.edu/9780262039536/value-sensitive-design/)
 
 ---
 
