@@ -1,0 +1,18 @@
+Design
+
+- [The Design of Everyday Things](https://mitpress.mit.edu/9780262640374/the-design-of-everyday-things/)
+
+---
+
+Hardware 
+
+- [The Hardware Hacker](https://nostarch.com/hardwarehackerpaperback)
+
+---
+
+Software & Libraries
+
+- [o.io: a Unified Communications Framework for Music, Intermedia and Cloud Interaction](https://john-maccallum.com/writings/oio_icmc_2014/oio_icmc_2014.pdf)
+- [Dynamic Message-Oriented Middleware with Open Sound Control and Odot](https://john-maccallum.com/writings/libo_bindings/libo_bindings.pdf)
+- [New Tools for Aspect-Oriented Programming in Music and Media Programming Environments](https://john-maccallum.com/writings/aspect_icmc_2014/aspect_icmc_2014.pdf)
+- [Dynamic, Instance-based, Object-oriented Programming in Max/MSP using OSC delegation](https://john-maccallum.com/writings/odot_icmc_2011/odot_icmc_2011.pdf)
