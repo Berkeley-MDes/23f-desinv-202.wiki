@@ -1,5 +1,3 @@
-## links, articles, etc
-
 ### MDes specific 
 
 - [past mDes student projects](https://jacobsinstitute.berkeley.edu/student-projects/)
