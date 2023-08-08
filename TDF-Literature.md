@@ -23,3 +23,4 @@ Software & Libraries
 Emergent Technologies
 
 - [Can AI Think in Systems?](https://www.wonderfulnarrative.com/thoughts/can-ai-think-in-systems)
+- [Cybernetics and Design: Conversations for Action](https://www.dubberly.com/articles/cybernetics-and-design-conversations-for-action-v2.html)
