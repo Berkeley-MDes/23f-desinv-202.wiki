@@ -34,3 +34,4 @@ Emergent Technologies
 - [Models of Models](https://www.dubberly.com/wp-content/uploads/2009/03/ddo_article_modelsofmodels1.pdf)
 - [What is Interaction?  Are There Different Types?](https://www.dubberly.com/wp-content/uploads/2009/01/ddo_article_whatisinteraction.pdf)
 - [Biomedia: The Age of Media With Life-like Behavior](https://www.google.com/books/edition/BioMedia/pCctzwEACAAJ?hl=en&kptab=overview)
+- [Designing for Emerging Technologies](https://www.oreilly.com/library/view/designing-for-emerging/9781449370626/)
