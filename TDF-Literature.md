@@ -30,6 +30,8 @@ Software & Libraries
 Emergent Technologies
 
 - [Can AI Think in Systems?](https://www.wonderfulnarrative.com/thoughts/can-ai-think-in-systems)
+- [What Computers Still Can't Do](https://www.goodreads.com/en/book/show/796506)
+- [The Age of Spiritual Machines](https://www.goodreads.com/en/book/show/83533)
 - [Cybernetics and Design: Conversations for Action](https://www.dubberly.com/articles/cybernetics-and-design-conversations-for-action-v2.html)
 - [The Relevance of Cybernetics to Design and AI Systems](https://www.dubberly.com/wp-content/uploads/2019/01/DDO-Article-Cybernetics-and-the-Design-of-the-User-Experience-of-AI-Systems.pdf)
 - [Models of Models](https://www.dubberly.com/wp-content/uploads/2009/03/ddo_article_modelsofmodels1.pdf)
