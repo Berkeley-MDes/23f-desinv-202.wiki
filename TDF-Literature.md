@@ -7,6 +7,7 @@ Design
 - [The Architecture Machine: Toward a More Human Environment](https://direct.mit.edu/books/oa-monograph/5049/The-Architecture-MachineToward-a-More-Human)
 - [Value Sensitive Design: Shaping Technology with Moral Imagination](https://mitpress.mit.edu/9780262039536/value-sensitive-design/)
 - [Bauhaus Futures](https://mitpress.mit.edu/9780262042918/bauhaus-futures/)
+- [Designing for Emerging Technologies](https://www.oreilly.com/library/view/designing-for-emerging/9781449370626/)
 
 ---
 
