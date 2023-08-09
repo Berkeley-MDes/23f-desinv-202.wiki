@@ -27,3 +27,4 @@
 ### Visual Studio Code
 
 - [Utilizing Intellisense](https://code.visualstudio.com/docs/editor/intellisense)
+- [User-generated Snippets](https://code.visualstudio.com/docs/editor/userdefinedsnippets)
