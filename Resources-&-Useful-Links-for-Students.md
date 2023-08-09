@@ -22,6 +22,7 @@
 
 - [Platform as a service](https://www.particle.io/platform/particle-iot-platform-as-a-service/)
 - [Device OS (native operating system of Photon2)](https://www.particle.io/platform/device-os/)
+- [Device OS API](https://docs.particle.io/reference/device-os/firmware/)
 
 ### Visual Studio Code
 
