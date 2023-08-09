@@ -1,4 +1,4 @@
-# The desinv-202 wiki!
+# The Technology Design Foundations desinv-202 wiki!  
 
 ### Welcome to (M)DES INV 202, Fall 2023
 
