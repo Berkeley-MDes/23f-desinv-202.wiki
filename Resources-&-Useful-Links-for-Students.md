@@ -12,7 +12,6 @@
 - [Citrus Invention Lab](https://invent.citris-uc.org/)
 - [Jacobs Hours and Access](https://jacobsinstitute.berkeley.edu/our-space/)
 - [Jacobs Tool Reservations](https://www.supersaas.com/schedule/Reservations)
-- [Jacobs Shopify - materials](https://accounts.shopify.com/lookup?rid=77931f8c-38a0-4215-b49a-661531e8cc5b)
 
 ---
 
