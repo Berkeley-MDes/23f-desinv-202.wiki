@@ -22,10 +22,15 @@
 
 ### Particle
 
+- [Photon 2 Datasheet](https://docs.particle.io/reference/datasheets/wi-fi/photon-2-datasheet/)
 - [Platform as a service](https://www.particle.io/platform/particle-iot-platform-as-a-service/)
 - [Device OS (Photon2 OS) getting started](https://www.particle.io/platform/device-os/)
 - [Device OS API](https://docs.particle.io/reference/device-os/firmware/)
 - [Particle.io shop](https://store.particle.io/collections/all)
+- [Cloud API](https://docs.particle.io/reference/cloud-apis/api/)
+- [Command Line Interface](https://docs.particle.io/reference/developer-tools/cli/)
+
+---
 
 ### Visual Studio Code
 
