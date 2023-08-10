@@ -6,6 +6,7 @@
 
 ### On and around campus
 
+- [Overview of Making at Jacobs](https://jacobsinstitute.berkeley.edu/making-at-jacobs/)
 - [Fabrication shop](https://ced.berkeley.edu/resources/fabrication-materials/fabrication-shop)
 - [Citrus Invention Lab](https://invent.citris-uc.org/)
 
