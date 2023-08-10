@@ -63,6 +63,12 @@ In order to register the device we must first obtain the MAC address of our devi
 
 install Particle Command Line Interface (install instructions [here](https://docs.particle.io/getting-started/developer-tools/cli/)) <br>
 in Terminal, type: ```$ particle serial mac```
+if you get: ```Could not get MAC address: Serial timed out``
+
+the status LED should be flashing blue (Wi-Fi listening mode)
+if it is not, put the device in listening mode by holding the MODE button for between 3-10 seconds
+in Terminal, type: ```$ particle serial mac```
+
 This will return your device's MAC address which you can use to register your device with the [Berkeley IoT Wi-Fi network](https://portal.berkeley.edu/wifi_access/devices). 
 Make sure you record the password that is generated, as you will not be able to see it again.
 
