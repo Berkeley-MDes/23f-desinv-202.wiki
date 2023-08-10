@@ -56,7 +56,7 @@ This is NOT a good option as it erases all stored Wifi locations from memory
 
 # Find MAC Address
 
-## Find MAC Address - method 1  (worked 1 of 3 times) 
+## Find MAC Address - method 1  (worked 1 of 5 times) 
 In order to use Cal WiFi with our Photons we must register our device with the 
 [Berkeley IoT Wi-Fi network](https://portal.berkeley.edu/wifi_access/devices) 
 In order to register the device we must first obtain the MAC address of our device
