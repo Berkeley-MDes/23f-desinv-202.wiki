@@ -7,6 +7,7 @@ Design
 - [The Architecture Machine: Toward a More Human Environment](https://direct.mit.edu/books/oa-monograph/5049/The-Architecture-MachineToward-a-More-Human)
 - [Value Sensitive Design: Shaping Technology with Moral Imagination](https://mitpress.mit.edu/9780262039536/value-sensitive-design/)
 - [Bauhaus Futures](https://mitpress.mit.edu/9780262042918/bauhaus-futures/)
+- [Hawkins: Diving into the Reasoning Behind our Design System](https://netflixtechblog.com/hawkins-diving-into-the-reasoning-behind-our-design-system-964a7357547)
 
 ---
 
