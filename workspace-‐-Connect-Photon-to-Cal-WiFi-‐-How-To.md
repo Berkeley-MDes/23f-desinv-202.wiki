@@ -58,7 +58,7 @@ This is NOT a good option as it erases all stored Wifi locations from memory
 
 ## Find MAC Address - method 1  (works reliably in Listening mode) 
 In order to use Cal WiFi with our Photons we must register our device with the 
-[Berkeley IoT Wi-Fi network](https://portal.berkeley.edu/wifi_access/devices) 
+[Berkeley IoT Wi-Fi network](https://portal.berkeley.edu/wifi_access/devices) <br>
 In order to register the device we must first obtain the MAC address of our device
 
 install Particle Command Line Interface (install instructions [here](https://docs.particle.io/getting-started/developer-tools/cli/)) <br>
