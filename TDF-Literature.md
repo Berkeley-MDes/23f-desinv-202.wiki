@@ -8,8 +8,7 @@ Design
 - [Value Sensitive Design: Shaping Technology with Moral Imagination](https://mitpress.mit.edu/9780262039536/value-sensitive-design/)
 - [Bauhaus Futures](https://mitpress.mit.edu/9780262042918/bauhaus-futures/)
 - [Hawkins: Diving into the Reasoning Behind our Design System](https://netflixtechblog.com/hawkins-diving-into-the-reasoning-behind-our-design-system-964a7357547)
-- [John Maeda: Design in Tech Report 2015](https://designintech.report/2015/03/15/design-in-tech-report-2015/)
-- [John Maeda: Design in Tech Report 2016](https://designintech.report/2016/03/13/design-in-tech-report-2016/)
+- John Maeda: Desgin in Tech Report [2015](https://designintech.report/2015/03/15/design-in-tech-report-2015/) / [2016](https://designintech.report/2016/03/13/design-in-tech-report-2016/)
 
 ---
 
