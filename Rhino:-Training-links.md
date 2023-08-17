@@ -4,25 +4,6 @@
 
 ---
 
-## Grasshopper
-
-[Learning Grasshopper](https://www.linkedin.com/learning/learning-grasshopper/want-to-create-and-edit-complex-forms?u=42798068)
-
-[Grasshopper Tips, Tricks, & Techniques](https://www.linkedin.com/learning/grasshopper-tips-tricks-and-techniques/tips-tricks-and-techniques-for-grasshopper?u=42798068)
-
-[Grasshopper Essential Training](https://www.linkedin.com/learning/grasshopper-essential-training/welcome?u=42798068)
-
-[Grasshopper and Rhino: C# Scripting](https://www.linkedin.com/learning/grasshopper-and-rhino-c-sharp-scripting/pushing-grasshopper-with-c-sharp?u=42798068)
-
-[Grasshopper: Generative Design for Architecture](https://www.linkedin.com/learning/grasshopper-generative-design-for-architecture/cyborg-designers?u=42798068)
-
-[Learning Algorithmic Design with Grasshopper](https://www.linkedin.com/learning/learning-algorithmic-design-with-grasshopper/harnessing-the-power-of-parametric-design-in-grasshopper?u=42798068)
-
-[Grasshopper and Rhino: Python Scripting](https://www.linkedin.com/learning/grasshopper-and-rhino-python-scripting/welcome?u=42798068)
-
-
----
-
 ## Rhino 7
 
 [Introducing Rhino 7](https://www.linkedin.com/learning/introducing-rhino-7/quick-start?u=42798068)
@@ -61,3 +42,22 @@
 ## Rhino and Furniture 
 
 [Rhino: Furniture Design](https://www.linkedin.com/learning/rhino-furniture-design/welcome?u=42798068)
+
+---
+
+## Grasshopper
+
+[Learning Grasshopper](https://www.linkedin.com/learning/learning-grasshopper/want-to-create-and-edit-complex-forms?u=42798068)
+
+[Grasshopper Tips, Tricks, & Techniques](https://www.linkedin.com/learning/grasshopper-tips-tricks-and-techniques/tips-tricks-and-techniques-for-grasshopper?u=42798068)
+
+[Grasshopper Essential Training](https://www.linkedin.com/learning/grasshopper-essential-training/welcome?u=42798068)
+
+[Grasshopper and Rhino: C# Scripting](https://www.linkedin.com/learning/grasshopper-and-rhino-c-sharp-scripting/pushing-grasshopper-with-c-sharp?u=42798068)
+
+[Grasshopper: Generative Design for Architecture](https://www.linkedin.com/learning/grasshopper-generative-design-for-architecture/cyborg-designers?u=42798068)
+
+[Learning Algorithmic Design with Grasshopper](https://www.linkedin.com/learning/learning-algorithmic-design-with-grasshopper/harnessing-the-power-of-parametric-design-in-grasshopper?u=42798068)
+
+[Grasshopper and Rhino: Python Scripting](https://www.linkedin.com/learning/grasshopper-and-rhino-python-scripting/welcome?u=42798068)
+
