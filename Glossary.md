@@ -10,6 +10,8 @@
 
 [Design](https://en.wikipedia.org/wiki/Design)
 
+[Designer](https://en.wikipedia.org/wiki/Designer)
+
 [Design Fiction](https://en.wikipedia.org/wiki/Design_fiction)
 
 [Digital Prototyping](https://en.wikipedia.org/wiki/Digital_prototyping)
@@ -19,6 +21,10 @@
 [Form Finding](https://ftlstudio.com/wp-content/uploads/2016/04Form%20Finding%20vs%20Shape%20Making.pdf)
 
 [Form Finding in Architecture](https://www.novatr.com/blog/form-finding-in-architecture)
+
+[Human-Computer Interaction](https://en.wikipedia.org/wiki/Human%E2%80%93computer_interaction)
+
+[Interaction Design](https://en.wikipedia.org/wiki/Interaction_design)
 
 [M.A.S.C.O.T.](https://en.wikipedia.org/wiki/Modular_Approach_to_Software_Construction_Operation_and_Test)
 
@@ -35,5 +41,14 @@ Rule-Based Design [1](https://en.wikipedia.org/wiki/Rule-based_system) [2](https
 [Societal Impact](https://careerhub.students.duke.edu/blog/2021/09/03/social-impact-definition-and-why-is-social-impact-important/)
 
 [Speculative Design](https://en.wikipedia.org/wiki/Speculative_design)
+
+[User-Centered Design](https://en.wikipedia.org/wiki/User-centered_design)
+
+[User Interface Design](https://en.wikipedia.org/wiki/User_interface_design)
+
+[Wireframe](https://en.wikipedia.org/wiki/Website_wireframe)
+
+[Whiteboarding](https://en.wikipedia.org/wiki/Whiteboarding)
+
 
 
