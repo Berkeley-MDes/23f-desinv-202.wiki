@@ -2,7 +2,7 @@
 
 [Constraint-Driven Design](https://www.ifte.de/mitarbeiter/lienig/analogBook_chapter_7_pp271.pdf)
 
-[Collaborative Design Software](https://en.wikipedia.org/wiki/Collaborative_software) [ex.1](https://en.wikipedia.org/wiki/Figma_(software)) [ex.2](https://app.mural.co/) [ex.3](https://miro.com/)
+[Collaborative Design Software](https://en.wikipedia.org/wiki/Collaborative_software) | [ex.1](https://en.wikipedia.org/wiki/Figma_(software)) [ex.2](https://app.mural.co/) [ex.3](https://miro.com/)
 
 [Critical Design](https://en.wikipedia.org/wiki/Critical_design)
 
@@ -34,7 +34,7 @@
 
 [Reference Design](https://en.wikipedia.org/wiki/Reference_design)
 
-Rule-Based Design [1](https://en.wikipedia.org/wiki/Rule-based_system) [2](https://ftacademy.org/files/archive/misc/OUNL_sf.net_Rule_Based_Design.pdf)
+Rule-Based Design | [1](https://en.wikipedia.org/wiki/Rule-based_system) [2](https://ftacademy.org/files/archive/misc/OUNL_sf.net_Rule_Based_Design.pdf)
 
 [Social Practice](https://en.wikipedia.org/wiki/Social_practice)
 
