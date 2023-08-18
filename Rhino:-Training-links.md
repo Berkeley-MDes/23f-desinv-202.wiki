@@ -45,7 +45,7 @@
 
 ---
 
-## Grasshopper
+## Grasshopper: LinkedIn learning
 
 [Learning Grasshopper](https://www.linkedin.com/learning/learning-grasshopper/want-to-create-and-edit-complex-forms?u=42798068)
 
@@ -60,4 +60,16 @@
 [Learning Algorithmic Design with Grasshopper](https://www.linkedin.com/learning/learning-algorithmic-design-with-grasshopper/harnessing-the-power-of-parametric-design-in-grasshopper?u=42798068)
 
 [Grasshopper and Rhino: Python Scripting](https://www.linkedin.com/learning/grasshopper-and-rhino-python-scripting/welcome?u=42798068)
+
+---
+
+## Grasshopper: Rhino3d recommended basics
+
+[Grasshopper: Getting Started (David Rutten)](https://vimeopro.com/rhino/grasshopper-getting-started-by-david-rutten)
+
+[Individualized Production in Architecture (RWTH Aachen)](https://www.youtube.com/watch?v=F5-9AcM9DFE&list=PL-h1dAD1GdifZq-dqCcGmVYjHEkGNIPW_)
+
+[Grasshopper Tutorials for Beginners (The Different Design)](https://www.youtube.com/playlist?list=PLIfg3sUCgQXDd9i4RGsFzrq4trTwuAkM0)
+
+[Jump Start Grasshopper (Rajaa Issa)](https://vimeo.com/showcase/9410915)
 
