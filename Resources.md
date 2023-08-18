@@ -38,3 +38,7 @@
 
 - [Utilizing Intellisense](https://code.visualstudio.com/docs/editor/intellisense)
 - [User-defined Snippets](https://code.visualstudio.com/docs/editor/userdefinedsnippets)
+
+### Downloadable files for starter projects
+
+- [Thingiverse](https://www.thingiverse.com/)
