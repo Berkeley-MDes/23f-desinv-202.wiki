@@ -3,13 +3,13 @@ Fall 2023 Syllabus
 
 ## Basic Information
 
-| Course Information            |                               |
-|:------------------------------|:------------------------------|
-| Course Number                 | DESINV 202                    | 
-| Course Title                  | Technology Design Foundations |
-| Units                         | 4                             |
-| Format                        | Lecture + Studio              |
-| Meeting Times                 | M  5p-7p and Th 5p-7p         |
+| Course Information                  |                                     |
+|:------------------------------------|:------------------------------------|
+| Course Number                       | DESINV 202                          | 
+| Course Title                        | Technology Design Foundations       |
+| Units                               | 4                                   |
+| Format                              | Lecture + Studio                    |
+| Meeting Times                       | Mondays  5p-7p & Thursdays 5p-7p    |
 
 ## Course Instructors
 
