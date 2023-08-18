@@ -55,6 +55,8 @@ Progress toward this goal will be reflected in the ability to:
 
 The class meets twice each week, for two hours per class meeting, and proceeds through a combination of lecture, workshop, “demo and build” days, studio work, presentation, and critique.
 
+--- 
+
 ### Requirements and Assessments
 
 Student work in this course is motivated by a sequence of foundational projects, outlined below, each of which is built around building competency in an emerging technology relevant to design practice. Each project is approximately 4-weeks in duration, and culminates in the presentation of a designed artifact at a critique. 
@@ -105,6 +107,8 @@ Weekly
 #### Final Assessment
 
 There is no final exam in this course. Rather, a final assessment of student performance is conducted as an evaluation of student’s growth over the semester as observed by instructors and documented in weekly progress reports and quality of work presented in formal project submissions.
+
+--- 
 
 ### Materials & Resources
 
