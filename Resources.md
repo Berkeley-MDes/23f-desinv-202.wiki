@@ -47,3 +47,4 @@
 - [Thingiverse](https://www.thingiverse.com/)
 - [Pinshape](https://pinshape.com)
 - [Tinkercad](https://www.tinkercad.com/)
+- [Prusa Printables](https://www.printables.com/model)
