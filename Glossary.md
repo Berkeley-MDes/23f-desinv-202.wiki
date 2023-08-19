@@ -16,6 +16,8 @@
 
 [Digital Prototyping](https://en.wikipedia.org/wiki/Digital_prototyping)
 
+[Environmental Design](https://en.wikipedia.org/wiki/Environmental_design)
+
 [Fabrication](https://en.wikipedia.org/wiki/Manufacturing)
 
 [Form Finding](https://ftlstudio.com/wp-content/uploads/2016/04Form%20Finding%20vs%20Shape%20Making.pdf)
