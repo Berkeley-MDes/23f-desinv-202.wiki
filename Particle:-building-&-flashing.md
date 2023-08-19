@@ -1,3 +1,12 @@
+### Configure Particle Workbench for your device
+
+1. Open VS Code
+1. Type `command-shift-p` / `control-shift-p` to expose the command palette
+1. Type `Configure Project for Device`, then click this option after it has popped up in the palette
+1. Select your device OS (as of this writing, the current stable rev is `OS@5.4.1`; you'll want to make sure you see `p2` in the list).  The newest should appear at the top of the list.  Hit `enter`.
+1. select your device (`p2`) and hit `enter`.
+1. You will be prompted to enter in your device ID.  If you do not know your device ID, you can obtain it either by following the instructions [here](https://github.com/Berkeley-MDes/desinv-202/wiki/Particle:-claim-your-device), or typing `particle identify` into the terminal in Particle Workbench.  Copy/paste the device ID into this field, then hit `enter`.
+
 ### Building in VS Code via Particle Workbench
 
 There are two main types of builds you can author with the Particle Workbench: Local builds and Cloud-based builds. <br>
