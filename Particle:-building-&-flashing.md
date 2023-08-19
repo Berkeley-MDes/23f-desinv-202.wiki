@@ -1,5 +1,7 @@
 ### Configure Particle Workbench for your device
 
+**Note:** these primers repeatedly refer to the _Command Palette_, which can be exposed in VS Code with the `command-shift-p` / `control-shift-p` key combo
+
 1. Open VS Code
 1. Type `command-shift-p` / `control-shift-p` to expose the command palette
 1. Type `Configure Project for Device`, then click this option after it has popped up in the palette
@@ -12,7 +14,7 @@
 ### Building in VS Code via Particle Workbench
 
 There are two main types of builds you can author with the Particle Workbench: Local builds and Cloud-based builds. <br>
-Particle.io offers some step-by-step tutorials for both.  **Note** that these primers repeatedly refer to the _Command Palette_, which can be exposed in VS Code with the `command-shift-p` / `control-shift-p` key combo:
+Particle.io offers some step-by-step tutorials for both:
 
 – [Local building and flashing](https://docs.particle.io/getting-started/developer-tools/workbench/#local-build-and-flash)
 
