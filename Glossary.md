@@ -44,6 +44,8 @@ Rule-Based Design | [1](https://en.wikipedia.org/wiki/Rule-based_system) [2](htt
 
 [Speculative Design](https://en.wikipedia.org/wiki/Speculative_design)
 
+[Sustainable Design](https://en.wikipedia.org/wiki/Sustainable_design)
+
 [User-Centered Design](https://en.wikipedia.org/wiki/User-centered_design)
 
 [User Interface Design](https://en.wikipedia.org/wiki/User_interface_design)
