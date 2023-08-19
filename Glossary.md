@@ -1,4 +1,4 @@
-[AEIOUH](https://www.linkedin.com/pulse/aeiou-handy-heuristic-framework-document-experiences-enrique-von-rohr/) | [2](https://openpracticelibrary.com/practice/aeiou-observation-framework/)
+AEIOUH | [1](https://www.linkedin.com/pulse/aeiou-handy-heuristic-framework-document-experiences-enrique-von-rohr/) [2](https://openpracticelibrary.com/practice/aeiou-observation-framework/)
 
 [Big Data](https://en.wikipedia.org/wiki/Big_data)
 
