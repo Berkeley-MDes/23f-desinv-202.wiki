@@ -50,6 +50,8 @@ Rule-Based Design | [1](https://en.wikipedia.org/wiki/Rule-based_system) [2](htt
 
 [User Interface Design](https://en.wikipedia.org/wiki/User_interface_design)
 
+[Unified Modeling Language](https://en.wikipedia.org/wiki/Unified_Modeling_Language)
+
 [Wireframe](https://en.wikipedia.org/wiki/Website_wireframe)
 
 [Whiteboarding](https://en.wikipedia.org/wiki/Whiteboarding)
