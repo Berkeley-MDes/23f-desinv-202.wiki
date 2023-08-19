@@ -48,3 +48,8 @@
 - [Pinshape](https://pinshape.com)
 - [Tinkercad](https://www.tinkercad.com/)
 - [Prusa Printables](https://www.printables.com/model)
+
+
+### Other resource collections
+- [Dr Sudhu's Interactive Art and Design Resources](https://github.com/loopstick/ResourcesForClasses)
+- [ITP NYU Physical Computing Videos](https://vimeo.com/channels/pcomp/)
