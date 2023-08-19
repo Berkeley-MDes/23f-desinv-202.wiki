@@ -26,7 +26,7 @@ Particle.io offers some step-by-step tutorials for both:
 
 ### Flashing applications with the Particle Web IDE
 
-You can also build applications in the browser wit the Particle Web IDE.
+You can also build applications in the browser with the Particle Web IDE.
 
 – [Getting started information regarding the Web IDE](https://docs.particle.io/getting-started/developer-tools/build/)
 
