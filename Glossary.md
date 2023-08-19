@@ -1,3 +1,5 @@
+[AEIOUH](https://www.linkedin.com/pulse/aeiou-handy-heuristic-framework-document-experiences-enrique-von-rohr/) | [2](https://openpracticelibrary.com/practice/aeiou-observation-framework/)
+
 [Big Data](https://en.wikipedia.org/wiki/Big_data)
 
 [Constraint-Driven Design](https://www.ifte.de/mitarbeiter/lienig/analogBook_chapter_7_pp271.pdf)
