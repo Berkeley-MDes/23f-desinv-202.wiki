@@ -24,6 +24,7 @@ Course TA & Supporting lectures:
 ---
 
 #### bCourse site: [https://bcourses.berkeley.edu/courses/1528355](https://bcourses.berkeley.edu/courses/1528355)
+#### Meeting location: [Jacobs Studio 310](https://jacobsinstitute.berkeley.edu/our-spaces-at-a-glance/)
 
 ---
 
