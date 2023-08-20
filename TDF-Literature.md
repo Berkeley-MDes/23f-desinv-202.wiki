@@ -1,4 +1,4 @@
-Design
+## Design
 
 - [The Design of Everyday Things](https://mitpress.mit.edu/9780262640374/the-design-of-everyday-things/)
 - [Discursive Design: Critical, Speculative, and Alternative Things](https://mitpress.mit.edu/9780262546553/discursive-design/)
@@ -12,7 +12,7 @@ Design
 
 ---
 
-Hardware 
+## Hardware 
 
 - [The Hardware Hacker](https://nostarch.com/hardwarehackerpaperback)
 - [The Secret Life of Pots](http://www.geofex.com/article_folders/potsecrets/potscret.htm)
@@ -20,7 +20,7 @@ Hardware
 
 ---
 
-Software & Libraries
+## Software & Libraries
 
 - [How to Reorient Computing for Just Sustainability](https://direct.mit.edu/books/oa-monograph/5594/InsolventHow-to-Reorient-Computing-for-Just)
 - [o.io: a Unified Communications Framework for Music, Intermedia and Cloud Interaction](https://john-maccallum.com/writings/oio_icmc_2014/oio_icmc_2014.pdf)
@@ -28,7 +28,7 @@ Software & Libraries
 
 ---
 
-Emergent Technologies
+## Emergent Technologies
 
 - [Can AI Think in Systems?](https://www.wonderfulnarrative.com/thoughts/can-ai-think-in-systems)
 - [What Computers Still Can't Do](https://www.goodreads.com/en/book/show/796506)
