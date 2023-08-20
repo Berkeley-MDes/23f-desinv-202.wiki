@@ -18,7 +18,7 @@ Instructors:
 - Thomas McLeish tjmcleish@berkeley.edu
 - Sudhu Tewari stewari@berkeley.edu 
 
-Course TA:
+Course TA & Supporting lectures:
 - Shm Garanganao Almeda shm.almeda@berkeley.edu
 
 ---
