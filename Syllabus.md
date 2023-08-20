@@ -23,6 +23,10 @@ Course TA & Supporting lectures:
 
 ---
 
+#### bCourse site: [https://bcourses.berkeley.edu/courses/1528355](https://bcourses.berkeley.edu/courses/1528355)
+
+---
+
 ### Course Description
 
 Technology Design Foundations (TDF) introduces foundational design and technology frameworks and builds skill sets essential to the design of products, services, environment, processes, and experiences enabled by emerging technologies. The course follows a design process that includes research, synthesis, concept generation, prototyping and testing, with an emphasis on iteration and refinement through multiple rounds of design critique. Students develop fluency across a range of core technologies, from fabrication to microcontrollers, and how to operationalize these tools within a design context. They engage with a highly technical series of individual and group projects to create a product-service system – leveraging both hardware and digital technologies – that addresses a well-defined need.
