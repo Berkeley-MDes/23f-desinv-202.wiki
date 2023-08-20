@@ -22,6 +22,8 @@ AEIOUH | [1](https://www.linkedin.com/pulse/aeiou-handy-heuristic-framework-docu
 
 [Fabrication](https://en.wikipedia.org/wiki/Manufacturing)
 
+[Flow Chart](https://en.wikipedia.org/wiki/Flowchart)
+
 [Form Finding](https://ftlstudio.com/wp-content/uploads/2016/04Form%20Finding%20vs%20Shape%20Making.pdf)
 
 [Form Finding in Architecture](https://www.novatr.com/blog/form-finding-in-architecture)
@@ -29,8 +31,6 @@ AEIOUH | [1](https://www.linkedin.com/pulse/aeiou-handy-heuristic-framework-docu
 [Human-Computer Interaction](https://en.wikipedia.org/wiki/Human%E2%80%93computer_interaction)
 
 [Interaction Design](https://en.wikipedia.org/wiki/Interaction_design)
-
-[M.A.S.C.O.T.](https://en.wikipedia.org/wiki/Modular_Approach_to_Software_Construction_Operation_and_Test)
 
 [Product Design](https://en.wikipedia.org/wiki/Product_design)
 
