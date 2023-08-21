@@ -30,7 +30,7 @@ If you're interested, you can install these other extensions:
 1. search for and install "p5.vscode" (JS-based programming environment for interactive visual prototyping)
 1. after installation, click on the `DETAILS` tab and follow the instructions on creating your first test project.
 
-#### Unity
+~~#### Unity~~
 
-1. In VS Code, locate the `Extensions` panel
-1. search for and install "Unity" (AR/VR environment)
+~~1. In VS Code, locate the `Extensions` panel~~
+~~1. search for and install "Unity" (AR/VR environment)~~
