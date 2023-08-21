@@ -96,11 +96,12 @@ There are no exams or quizzes in this course.
 
 Student grades are evaluated on an absolute scale (not on a curve), with the weighting of course components as follows:
 
-- 25% 	Foundational Project 1
-- 25% 	Foundational Project 2
-- 25%	Foundational Project 3
+- 20% 	Foundational Project 1
+- 20% 	Foundational Project 2
+- 20%	Foundational Project 3
 - 20% 	Final project
-- 5% 	Attendance and Participation (Individual)
+- 20% 	Participation (Individual reflection + Progress reports)
+
 
 To be considered – and due to the abbreviated nature of this course – any grade appeals on the final assignment must be articulated within two days of grade posting.
 
