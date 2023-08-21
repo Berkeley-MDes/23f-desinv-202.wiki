@@ -17,6 +17,7 @@
 - [The Hardware Hacker](https://nostarch.com/hardwarehackerpaperback)
 - [The Secret Life of Pots](http://www.geofex.com/article_folders/potsecrets/potscret.htm)
 - [The Inmates Are Running the Asylum](https://www.oreilly.com/library/view/inmates-are-running/0672326140/)
+- [Physical Computing:  Sensing and Controlling the Physical World with Computers](http://www.nomads.usp.br/pesquisas/design/objetos_interativos/arquivos/restrito/Thomson,.Physical.Computing.Sensing.and.Controlling.(2004).LinG.LotB.pdf)
 
 ---
 
