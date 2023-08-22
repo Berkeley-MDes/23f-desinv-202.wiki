@@ -10,6 +10,7 @@ Fall 2023 Syllabus
 | Units                               | 4                                   |
 | Format                              | Lecture + Studio                    |
 | Meeting Times                       | Mondays  5p-7p & Thursdays 5p-7p    |
+| Location                            | [Jacobs Studio 310](https://jacobsinstitute.berkeley.edu/our-spaces-at-a-glance/) |
 
 ## Course Instructors
 
@@ -24,7 +25,6 @@ Course TA & Supporting lectures:
 ---
 
 #### bCourse site: [https://bcourses.berkeley.edu/courses/1528355](https://bcourses.berkeley.edu/courses/1528355)
-#### Meeting location: [Jacobs Studio 310](https://jacobsinstitute.berkeley.edu/our-spaces-at-a-glance/)
 
 ---
 
