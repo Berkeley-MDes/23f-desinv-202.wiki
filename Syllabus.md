@@ -107,8 +107,10 @@ To be considered – and due to the abbreviated nature of this course – any gr
 
 #### Participation
 
-Asfd - TJ adds some resources for sharing with team [Jeff + Sudhu] on teamwork and individual reflection [ in progress see git-wiki]
-Weekly
+Weekly Personal Assessment <- TJ
+
+Weekly Progress Report <- ST
+
 
 #### Final Assessment
 
