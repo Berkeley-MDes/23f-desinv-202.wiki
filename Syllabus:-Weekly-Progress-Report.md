@@ -1,4 +1,4 @@
-
+# Weekly Progress Report
 
 Each week you will submit a ‘Progress Report’ documenting the work you’ve done that week. Include all relevant materials, this can be your ‘breadcrumb trail’ where you post the resources that led you to your project goals.
 
@@ -8,16 +8,16 @@ You will use [markdown formatting](https://docs.github.com/en/get-started/writin
 
 Each week’s progress report must include:
 
-Reflective & Speculative Assessment
+### Reflective & Speculative Assessment
 - Reflections on what you learned and how you learned it
  - an assessment of the state of your work
  - speculation on future direction for the work
  - bonus: thoughtful description of something interesting and relevant you heard about in the news or industry publications
 
-Images & Video
+### Images & Video
 - images & video should be unified with your presentation (not just a folder of images)
   - images & video should be directly relevant to the project (What does each shot show us?)
 
-Sketches, Drawings, and Diagrams 
+### Sketches, Drawings, and Diagrams 
 - this could include flowcharts, design files, whiteboarding, storyboards, etc
 - pencil & paper sketches, drawings, post-its, etc  (photographed or scanned and uploaded)
