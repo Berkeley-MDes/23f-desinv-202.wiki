@@ -10,7 +10,7 @@
 
 ### - [Project 1](https://github.com/Berkeley-MDes/desinv-202/wiki/Projects:-Foundational-Projects)
 
-## **Project Descriptions**
+## **Project Entry Levels**
 
 ### - [Descriptions](https://github.com/Berkeley-MDes/desinv-202/wiki/Projects:-Project-Descriptions)
 
