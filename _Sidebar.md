@@ -6,13 +6,13 @@
 ### - [202 Literature](https://github.com/Berkeley-MDes/desinv-202/wiki/TDF-Literature)
 ### - [202 Glossary](https://github.com/Berkeley-MDes/desinv-202/wiki/Glossary)
 
----
+***
 
 ## **Weekly activities**
 
 ### - [Weekly Progress Report](https://github.com/Berkeley-MDes/desinv-202/wiki/Weekly-Progress-Report)
 
----
+***
 
 ## **Projects**
 
@@ -22,7 +22,7 @@
 
 ### - [Details](https://github.com/Berkeley-MDes/desinv-202/wiki/Projects:-Project-Entry-Levels)
 
----
+***
 
 ## **Training**
 
