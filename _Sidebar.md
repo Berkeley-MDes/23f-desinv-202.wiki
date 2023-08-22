@@ -18,3 +18,6 @@
 
 ### - [Details](https://github.com/Berkeley-MDes/desinv-202/wiki/Projects:-Project-Entry-Levels)
 
+## **Training**
+
+### - [Rhino Training](https://github.com/Berkeley-MDes/desinv-202/wiki/Rhino:-Training-links)
