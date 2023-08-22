@@ -1,4 +1,4 @@
-## **TDF Documents**
+## **TDF Pages**
 
 ### - [Syllabus](https://github.com/Berkeley-MDes/desinv-202/wiki/Syllabus)
 
