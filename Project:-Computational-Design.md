@@ -34,7 +34,7 @@
 1. explore a multi-faceted approach to making the thing with rhino+grasshopper
 1. ask yourself:  how are these inputs related to design issues?  What other design issues could you capture?  write up and submit the answer <requirements for length and/or breadth>
 
-### Critically evaluate your work <summarize>
+### 4th stage: Critically evaluate your work <summarize>
 
 come up with a metric of evaluation for the design
 1a. come up with a quantitative metric
@@ -44,10 +44,12 @@ explore these metrics with galapagos, in order to to explore the design solution
 (gSheets) load the values into your model to recreate the result
 present this evaluation <needs context designation>
 
-### Incorporate; make a physical thing <summarize>
+### 5th stage: Incorporate & make a physical thing <summarize>
 
 1. laser cut a result of your choice using CAD+Laser Cutter/Printing
 1. 3D print a result using CAD+Laser Cutter/Printing
+
+--- 
 
 ### Final Critique & Eval <summarize>
 
