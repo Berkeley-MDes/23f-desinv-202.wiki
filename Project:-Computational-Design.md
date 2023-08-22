@@ -19,7 +19,7 @@
 
 ### 1st stage:  <summarize>
 
-1. make an illustration of the thing
+1. make an illustration of something important to you
 1. recreate the illustration you made and improve it
 1. use rhino to build the thing
 1. describe the construction of this object as a series of instructions
