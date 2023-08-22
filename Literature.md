@@ -25,7 +25,6 @@
 
 - [The Nature of Code](https://natureofcode.com/book/)
 - [How to Reorient Computing for Just Sustainability](https://direct.mit.edu/books/oa-monograph/5594/InsolventHow-to-Reorient-Computing-for-Just)
-- [The Unicorn Project](https://itrevolution.com/product/the-unicorn-project/)
 - [Code Complete](https://www.oreilly.com/library/view/code-complete-2nd/0735619670/)
 - [Refactoring: Improving the Design of Existing Code](https://martinfowler.com/books/refactoring.html)
 - [o.io: a Unified Communications Framework for Music, Intermedia and Cloud Interaction](https://john-maccallum.com/writings/oio_icmc_2014/oio_icmc_2014.pdf)
