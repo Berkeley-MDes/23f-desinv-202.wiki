@@ -8,4 +8,4 @@ We expect that you will attend as much of the lecture/lab as you are able.
 
 We expect that you are taking on the projects with rigor, and that even if you choose a neophyte level, you'll be challenged (it's presumed under this context that you may have difficulty with the material).  We will have boilerplate demo projects which you can use to follow along in order to learn the subjects.  Your expertise in other areas (areas which may not pertain to the project at hand) may be called upon regardless in order to educate your peers.
 
-We expect that you will be collaborating and checking-in on a weekly basis via progress reports (outlined by Sudhu)
+We expect that you will be collaborating and checking-in on a weekly basis via progress reports
