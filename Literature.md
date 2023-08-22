@@ -27,7 +27,6 @@
 - [How to Reorient Computing for Just Sustainability](https://direct.mit.edu/books/oa-monograph/5594/InsolventHow-to-Reorient-Computing-for-Just)
 - [The Unicorn Project](https://itrevolution.com/product/the-unicorn-project/)
 - [Refactoring: Improving the Design of Existing Code](https://martinfowler.com/books/refactoring.html)
-- [Working Effectively with Legacy Code](https://www.pearson.com/en-us/subject-catalog/p/working-effectively-with-legacy-code)
 - [o.io: a Unified Communications Framework for Music, Intermedia and Cloud Interaction](https://john-maccallum.com/writings/oio_icmc_2014/oio_icmc_2014.pdf)
 - [Dynamic Message-Oriented Middleware with Open Sound Control and Odot](https://john-maccallum.com/writings/libo_bindings/libo_bindings.pdf)
 
