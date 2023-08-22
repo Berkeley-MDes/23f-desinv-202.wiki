@@ -12,6 +12,12 @@
 
 ---
 
+## Design Communication
+
+- [The UML User Guide](https://books.google.com/books/about/The_Unified_Modeling_Language_User_Guide.html?id=xfQ8JCbxDK8C)
+
+---
+
 ## Hardware 
 
 - [The Hardware Hacker](https://nostarch.com/hardwarehackerpaperback)
