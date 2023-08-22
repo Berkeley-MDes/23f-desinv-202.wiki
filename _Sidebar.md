@@ -1,5 +1,6 @@
 ## **TDF Pages**
 
+### - [Home](https://github.com/Berkeley-MDes/desinv-202/wiki/Home)
 ### - [Syllabus](https://github.com/Berkeley-MDes/desinv-202/wiki/Syllabus)
 
 ## **Weekly activities**
