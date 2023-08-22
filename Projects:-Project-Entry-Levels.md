@@ -1,3 +1,5 @@
+_WILL BE EDITED SHORTLY_
+
 We present three entry points available for all projects.  You are able to choose a _neophyte_ level no more than once throughout the semester, based on your own comfort level with the material, combined with interest.  You are required to choose an _expert_ designation at least once throughout the semester.  The "middle road" is named _default_.
 
 We expect you all to adhere to your chosen challenge level in a given project.  Please see the wiki for detailed definitions for challenge-specific entry points into a given project.  These are to be agreed upon before you start, whether in an individual project (project 1), or within the context of a group.
