@@ -24,6 +24,7 @@
 ## Software & Libraries
 
 - [Overview of Programming Books, sorted by expertise level](https://www.programmingbooks.dev/)
+- [Structure and Interpretation of Computer Programs](https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/6515/sicp.zip/index.html)
 - [The Nature of Code](https://natureofcode.com/book/)
 - [How to Reorient Computing for Just Sustainability](https://direct.mit.edu/books/oa-monograph/5594/InsolventHow-to-Reorient-Computing-for-Just)
 - [Code Complete](https://www.oreilly.com/library/view/code-complete-2nd/0735619670/)
