@@ -12,5 +12,5 @@
 
 ## **Project Entry Levels**
 
-### - [Descriptions](https://github.com/Berkeley-MDes/desinv-202/wiki/Projects:-Project-Descriptions)
+### - [Details](https://github.com/Berkeley-MDes/desinv-202/wiki/Projects:-Project-Entry-Levels)
 
