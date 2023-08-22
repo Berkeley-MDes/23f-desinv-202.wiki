@@ -2,6 +2,8 @@
 
 ### - [Home](https://github.com/Berkeley-MDes/desinv-202/wiki/Home)
 ### - [Syllabus](https://github.com/Berkeley-MDes/desinv-202/wiki/Syllabus)
+### - [Resources](https://github.com/Berkeley-MDes/desinv-202/wiki/Resources)
+### - [TDF Literature](https://github.com/Berkeley-MDes/desinv-202/wiki/TDF-Literature)
 
 ## **Weekly activities**
 
