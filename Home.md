@@ -1,6 +1,6 @@
 # The Technology Design Foundations DESINV 202 Wiki
 
-### Welcome to the (M)DES INV 202, Fall 2023
+### Welcome to the (M)DES INV 202, Fall 2023 !
 
 This semester we'll be covering a broad range of topics, including design thinking and communication, prototyping in both virtual and physical spaces, how to collaborate in teams, and how to develop new tools and considerations using emergent technologies.  Your MDes cohort is comprised of an incredible group of people from a diverse range of backgrounds.  We are very excited to see what you do as the semester progresses.  
 
