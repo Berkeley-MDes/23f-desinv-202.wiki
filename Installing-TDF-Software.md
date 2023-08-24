@@ -8,12 +8,12 @@
 * openProcessing / p5js (browser-based)
 * Figma (browser-based+Dev Mode [VSCode])
 * VSCode (Visual Studio Code, two options for browser)
-* [Github copilot [inside VSCode, VStudio]](https://docs.github.com/en/billing/managing-billing-for-github-copilot/about-billing-for-github-copilot) - An AI Pair Programmer and learning assistant used while working in VSCode
 * Visual Studio [for advanced development of Grasshopper components]
 * Google Apps Script
 
 ### Optional (useful):
 
+* [Github copilot [inside VSCode, VStudio]](https://docs.github.com/en/billing/managing-billing-for-github-copilot/about-billing-for-github-copilot) - An AI Pair Programmer and learning assistant used while working in VSCode
 * Mural [design communication and thinking]
 * Miro [design communication and thinking]
 * Various web-based collaborative coding tools [browser sandboxes]
