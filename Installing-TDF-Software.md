@@ -1,15 +1,14 @@
 # TDF Software #
 
 ### Required Software:
-
+* Adobe Creative Suite. UC Berkeley students have free access to the Adobe Creative Cloud suite. You can find more information and request your Adobe CC license [here](https://software.berkeley.edu/adobe-creative-cloud).
+* Github - [Click here to create your course repository, if you haven't already.](https://classroom.github.com/a/bpq-ykR3) (Shm sent this out in an email at the beginning of the course.)
+* Figma. It will provide a creative collaboration space for us to work together, and is free for students - sign up using your Berkeley email [here.](https://www.figma.com/)
 * Rhino & Grasshopper - 90 day trial (00 after that)
 * Particle IDE (browser based)
 * Particle Workbench (VSCode)
 * openProcessing / p5js (browser-based)
-* Figma (browser-based+Dev Mode [VSCode])
-* VSCode (Visual Studio Code, two options for browser)
-* Visual Studio [for advanced development of Grasshopper components]
-* Google Apps Script
+* VSCode (Visual Studio Code) [https://code.visualstudio.com](https://code.visualstudio.com)
 
 ### Optional (useful):
 
