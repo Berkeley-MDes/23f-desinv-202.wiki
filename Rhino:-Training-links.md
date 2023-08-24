@@ -1,5 +1,5 @@
 
-## Rhino 7 Quick Start: Youtube Videos via Rhinoceros3d
+## Rhino 7 Quick Start: YouTube Videos from Rhinoceros3d
 
 [An overview of the Rhino 7 for Mac user interface](https://vimeo.com/644130274)
 
