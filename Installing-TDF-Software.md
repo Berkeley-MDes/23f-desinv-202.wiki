@@ -1,4 +1,27 @@
-## Instructions for getting the TDF baseline VS Code installation up and running:
+# TDF Software #
+
+### Required Software:
+
+* Rhino & Grasshopper - 90 day trial (00 after that)
+* Particle IDE (browser based)
+* Particle Workbench (VSCode)
+* openProcessing / p5js (browser-based)
+* Figma (browser-based+Dev Mode [VSCode])
+* VSCode (Visual Studio Code, two options for browser)
+* [Github copilot [inside VSCode, VStudio]](https://docs.github.com/en/billing/managing-billing-for-github-copilot/about-billing-for-github-copilot) - An AI Pair Programmer and learning assistant used while working in VSCode
+* Visual Studio [for advanced development of Grasshopper components]
+* Google Apps Script
+
+### Optional (useful):
+
+* Mural [design communication and thinking]
+* Miro [design communication and thinking]
+* Various web-based collaborative coding tools [browser sandboxes]
+* OpenAI API, Semantic Kernel, other APIs [emergent tech]
+* Faust (optional), Tone.js [Digital Signal Processing / synthesis]
+* Unity [augmented reality / virtual reality]
+
+# Instructions for getting the TDF baseline VS Code installation up and running:
 
 1. download VS Code from [this link](https://code.visualstudio.com/Download) after matching your operating system to the download option.
 1. Extract the installer and run.  If applicable, drag the application to your Applications folder
@@ -13,9 +36,9 @@ You can start developing code for the particle in VS code, as well as using the 
 
 ---
 
-## Optional extras
+## Optional Installation Extras
 
-If you're interested, you can install these other extensions:
+If you're interested, you can install these VSCode extensions:
 
 #### Github Copilot
 
