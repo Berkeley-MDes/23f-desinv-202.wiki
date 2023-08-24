@@ -1,6 +1,7 @@
 # TDF Software #
 
 ### Required Software:
+
 * Adobe Creative Suite. UC Berkeley students have free access - find more information and request your Adobe CC license [here](https://software.berkeley.edu/adobe-creative-cloud).
 * Github - [Click here to create your course repository, if you haven't already.](https://classroom.github.com/a/bpq-ykR3) (Shm sent this out in an email at the beginning of the course.)
 * [Figma](https://www.figma.com/). It will provide a creative collaboration space for us to work together, and is free for students - sign up using your Berkeley email. 
@@ -12,12 +13,12 @@
 
 ### Optional (useful):
 
-* Github copilot [(VSCode Extension)](https://docs.github.com/en/billing/managing-billing-for-github-copilot/about-billing-for-github-copilot) - An AI Pair Programmer and learning assistant used while working in VSCode
+* Github copilot ([VSCode Extension](https://docs.github.com/en/billing/managing-billing-for-github-copilot/about-billing-for-github-copilot)) - An AI Pair Programmer and learning assistant used while working in VSCode
 * Mural [design communication and thinking]
 * Miro [design communication and thinking]
 * Various web-based collaborative coding tools [browser sandboxes]
 * OpenAI API, Semantic Kernel, other APIs [emergent tech]
-* Faust (optional), Tone.js [Digital Signal Processing / synthesis]
+* Faust, Tone.js [Digital Signal Processing / Synthesis]
 * Unity [augmented reality / virtual reality]
 
 
@@ -52,8 +53,3 @@ If you're interested, you can install these VSCode extensions:
 1. In VS Code, locate the `Extensions` panel
 1. search for and install "p5.vscode" (JS-based programming environment for interactive visual prototyping)
 1. after installation, click on the `DETAILS` tab and follow the instructions on creating your first test project.
-
-~~#### Unity~~
-
-~~1. In VS Code, locate the `Extensions` panel~~
-~~1. search for and install "Unity" (AR/VR environment)~~
