@@ -45,9 +45,9 @@ You can start developing code for the particle in VS code, as well as using the 
 
 ---
 
-## Optional VSCode Extensions:
+## VSCode Extensions:
 
-If you're interested, you can install these VSCode extensions:
+Here’s how to install these useful VSCode extensions:
 
 #### p5js (Proce55ing)
 
