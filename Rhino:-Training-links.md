@@ -3,7 +3,7 @@
 [Kyle Steinfeld's Rhino Tutorials](https://bcourses.berkeley.edu/courses/1494911) (architecture focused)
 
 ---
-## Rhino 7 Quick Start (https://www.youtube.com/@Rhinoceros3d)
+## Rhino 7 Quick Start: Youtube Videos via Rhinoceros3d
 
 [An overview of the Rhino 7 for Mac user interface](https://vimeo.com/644130274)
 [Overview of the Rhino 7 for Windows User Interface](https://www.youtube.com/watch?v=V67fq8eCY8A&list=PLWIvZT_UEpWXp1ZYFiQ01w2nf4HApO09t&index=1)
