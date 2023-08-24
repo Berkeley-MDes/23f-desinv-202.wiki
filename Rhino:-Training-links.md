@@ -6,7 +6,9 @@
 ## Rhino 7 Quick Start: Youtube Videos via Rhinoceros3d
 
 [An overview of the Rhino 7 for Mac user interface](https://vimeo.com/644130274)
+
 [Overview of the Rhino 7 for Windows User Interface](https://www.youtube.com/watch?v=V67fq8eCY8A&list=PLWIvZT_UEpWXp1ZYFiQ01w2nf4HApO09t&index=1)
+
 [Navigation and Display in Rhino](https://www.youtube.com/watch?v=io-dr3NdSaE&list=PLWIvZT_UEpWXp1ZYFiQ01w2nf4HApO09t&index=2)
 
 
