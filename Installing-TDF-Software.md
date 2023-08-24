@@ -3,7 +3,7 @@
 ### Required Software:
 
 * Adobe Creative Suite. UC Berkeley students have free access - find more information and request your Adobe CC license [here](https://software.berkeley.edu/adobe-creative-cloud).
-* Github - [Click here to create your course repository, if you haven't already.](https://classroom.github.com/a/bpq-ykR3) (Shm sent this out in an email at the beginning of the course.)
+* Github - [Click here to create your course repository, if you haven't already](https://classroom.github.com/a/bpq-ykR3) (Shm sent this out in an email at the beginning of the course).
 * [Figma](https://www.figma.com/). It will provide a creative collaboration space for us to work together, and is free for students - sign up using your Berkeley email. 
 * [Rhino & Grasshopper](https://www.rhino3d.com/en/sales/north-america/United_States/) - Free 90 day trial, 80% off ($195) for students afterwards, for a lifetime subscription.
 * Particle IDE [(browser based)](https://login.particle.io/login?redirect=https://build.particle.io/build)
