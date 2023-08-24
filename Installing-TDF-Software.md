@@ -32,6 +32,14 @@
 1. follow the instructions outlined [here](https://docs.particle.io/getting-started/developer-tools/workbench/) to test your first Particle build.  You will need your `Photon 2` connected to your computer via usb in order to flash the first time and start using the development environment.
 1. Once you're satisfied that you have a working environment, go back to the `Extensions` panel and search for + install "Figma for VS Code"
 
+#### Github Copilot
+
+1. In VS Code, locate the `Extensions` panel
+1. search for and install "Github Copilot" ("Your AI pair programmer" - assist your coding tasks in VS Code via pair programming)
+1. follow [these instructions](https://docs.github.com/en/copilot/getting-started-with-github-copilot?tool=vscode) to authenticate Copilot and link your Github environment in VS Code.  Note:  you may need to request an EDU version of the software in order to link it with Github, which involves you having a Github Account, uploading your EDU documents to prove your status as a student, and receiving a verification via email that Copilot has been authorized to be used in your account.  Github walks students through this process [here](https://education.github.com/benefits?type=student).  *note to teachers: update the URL to query 'teacher' instead of student*
+1. once you have authenticated the installation between Github and VS Code, you can attempt your first coding suggestion by navigating [here](https://docs.github.com/en/copilot/getting-started-with-github-copilot#seeing-your-first-suggestion-2).
+
+
 You're all set!
 You can start developing code for the particle in VS code, as well as using the Figma developer integrations for VS Code as you design your prototypes.  
 
@@ -41,15 +49,10 @@ You can start developing code for the particle in VS code, as well as using the 
 
 If you're interested, you can install these VSCode extensions:
 
-#### Github Copilot
-
-1. In VS Code, locate the `Extensions` panel
-1. search for and install "Github Copilot" ("Your AI pair programmer" - assist your coding tasks in VS Code via pair programming)
-1. follow [these instructions](https://docs.github.com/en/copilot/getting-started-with-github-copilot?tool=vscode) to authenticate Copilot and link your Github environment in VS Code.  Note:  you may need to request an EDU version of the software in order to link it with Github, which involves you having a Github Account, uploading your EDU documents to prove your status as a student, and receiving a verification via email that Copilot has been authorized to be used in your account.  Github walks students through this process [here](https://education.github.com/benefits?type=student).  *note to teachers: update the URL to query 'teacher' instead of student*
-1. once you have authenticated the installation between Github and VS Code, you can attempt your first coding suggestion by navigating [here](https://docs.github.com/en/copilot/getting-started-with-github-copilot#seeing-your-first-suggestion-2).
-
 #### p5js (Proce55ing)
 
 1. In VS Code, locate the `Extensions` panel
 1. search for and install "p5.vscode" (JS-based programming environment for interactive visual prototyping)
 1. after installation, click on the `DETAILS` tab and follow the instructions on creating your first test project.
+
+#### More TBA
