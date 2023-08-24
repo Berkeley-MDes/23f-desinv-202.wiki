@@ -8,11 +8,11 @@
 * Particle IDE [(browser based)](https://login.particle.io/login?redirect=https://build.particle.io/build)
 * [openProcessing](https://openprocessing.org/) / [p5js](https://editor.p5js.org/) (browser-based, or via [VSCode extension](https://github.com/Berkeley-MDes/desinv-202/wiki/Installing-TDF-Software/_edit#optional-installation-extras))
 * VSCode [(Visual Studio Code)](https://code.visualstudio.com)
+* Particle Workbench ([VSCode extension](https://github.com/Berkeley-MDes/desinv-202/wiki/Installing-TDF-Software/_edit#optional-installation-extras))
 
 ### Optional (useful):
 
 * Github copilot [(VSCode Extension)](https://docs.github.com/en/billing/managing-billing-for-github-copilot/about-billing-for-github-copilot) - An AI Pair Programmer and learning assistant used while working in VSCode
-* Particle Workbench ([VSCode extension](https://github.com/Berkeley-MDes/desinv-202/wiki/Installing-TDF-Software/_edit#optional-installation-extras))
 * Mural [design communication and thinking]
 * Miro [design communication and thinking]
 * Various web-based collaborative coding tools [browser sandboxes]
