@@ -1,8 +1,4 @@
-## Mdes specific
 
-[Kyle Steinfeld's Rhino Tutorials](https://bcourses.berkeley.edu/courses/1494911) (architecture focused)
-
----
 ## Rhino 7 Quick Start: Youtube Videos via Rhinoceros3d
 
 [An overview of the Rhino 7 for Mac user interface](https://vimeo.com/644130274)
@@ -11,7 +7,12 @@
 
 [Navigation and Display in Rhino](https://www.youtube.com/watch?v=io-dr3NdSaE&list=PLWIvZT_UEpWXp1ZYFiQ01w2nf4HApO09t&index=2)
 
+---
+## Mdes specific
 
+[Kyle Steinfeld's Rhino Tutorials](https://bcourses.berkeley.edu/courses/1494911) (architecture focused)
+
+---
 ## Rhino 7
 
 [Introducing Rhino 7](https://www.linkedin.com/learning/introducing-rhino-7/quick-start?u=42798068)
