@@ -6,12 +6,16 @@ The repositories you create at the beginning of this course are going to be loca
 
 ## Github Markdown info
 
-[Markdown](https://en.wikipedia.org/wiki/Markdown) is a lightweight markup language for creating formatted text using a plain-text editor.  It is the mode of formatting that we ask you to engage in during this course, and allows for styling text that you submit your [weekly progress reports](https://github.com/Berkeley-MDes/desinv-202/wiki/3.0-Weekly-Submissions) in.  Here are some links to get you started using Markdown:
+[Markdown](https://en.wikipedia.org/wiki/Markdown) is a lightweight markup language for creating formatted text using a plain-text editor.  It is the mode of formatting that we ask you to engage in during this course, and allows for styling text that you submit your [weekly progress reports](https://github.com/Berkeley-MDes/desinv-202/wiki/3.0-Weekly-Submissions) in.  
 
-- [Getting Started with Writing & Formatting on Github](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/about-writing-and-formatting-on-github)
+--- 
 
-- [Basic Writing & Formatting Syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+### Here are some links to get you started using Markdown:
 
-- [Github-Flavored Markdown](https://github.github.com/gfm/)
+1. [Getting Started with Writing & Formatting on Github](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/about-writing-and-formatting-on-github)
 
-- [Writing on Github](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting)
+1. [Basic Writing & Formatting Syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+
+1. [Github-Flavored Markdown](https://github.github.com/gfm/)
+
+1. [Writing on Github](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting)
