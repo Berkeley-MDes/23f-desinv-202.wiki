@@ -1,4 +1,10 @@
-## Github & Markdown
+## Github student repository locations
+
+The repositories you create at the beginning of this course are going to be located [here](https://github.com/orgs/Berkeley-MDes/repositories)
+
+---
+
+## Github Markdown info
 
 [Markdown](https://en.wikipedia.org/wiki/Markdown) is a lightweight markup language for creating formatted text using a plain-text editor.  It is the mode of formatting that we ask you to engage in during this course, and allows for styling text that you submit your [weekly progress reports](https://github.com/Berkeley-MDes/desinv-202/wiki/3.0-Weekly-Submissions) in.  Here are some links to get you started using Markdown:
 
