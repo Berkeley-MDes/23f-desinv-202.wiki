@@ -1,6 +1,6 @@
-## Github student repository locations
+## Student repository locations
 
-Locate your repository [here](https://classroom.github.com/a/bpq-ykR3)
+Locate your personal repository [here](https://classroom.github.com/a/bpq-ykR3)
 
 ---
 
