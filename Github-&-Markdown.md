@@ -1,6 +1,6 @@
 ## Github student repository locations
 
-The repositories you create at the beginning of this course are going to be located [here](https://github.com/orgs/Berkeley-MDes/repositories)
+Locate your repository [here](https://classroom.github.com/a/bpq-ykR3)
 
 ---
 
