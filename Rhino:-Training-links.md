@@ -82,3 +82,4 @@
 
 [Jump Start Grasshopper (Rajaa Issa)](https://vimeo.com/showcase/9410915)
 
+[ParaCourse step-by-step](https://www.youtube.com/@paracourse/featured)
