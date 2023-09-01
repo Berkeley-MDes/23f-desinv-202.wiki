@@ -8,7 +8,7 @@
 [Navigation and Display in Rhino](https://www.youtube.com/watch?v=io-dr3NdSaE&list=PLWIvZT_UEpWXp1ZYFiQ01w2nf4HApO09t&index=2)
 
 ---
-## Mdes specific
+## MDes specific
 
 [Kyle Steinfeld's Rhino Tutorials](https://bcourses.berkeley.edu/courses/1494911) (architecture focused)
 
