@@ -22,4 +22,4 @@ Locate your personal repository [here](https://classroom.github.com/a/bpq-ykR3)
 
 ### Beyond basic styling
 
-1. [Nida Khan's career-oriented suggestions for styling](https://www.sitepoint.com/github-profile-readme/)
+- [Nida Khan's career-oriented suggestions for styling](https://www.sitepoint.com/github-profile-readme/)
