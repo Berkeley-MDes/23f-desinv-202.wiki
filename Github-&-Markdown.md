@@ -19,3 +19,7 @@ Locate your personal repository [here](https://classroom.github.com/a/bpq-ykR3)
 1. [Github-Flavored Markdown](https://github.github.com/gfm/)
 
 1. [Writing on Github](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting)
+
+### Beyond basic styling
+
+1. [Nida Khan's career-oriented suggestions for styling](https://www.sitepoint.com/github-profile-readme/)
