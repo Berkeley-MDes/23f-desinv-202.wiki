@@ -7,6 +7,8 @@
 
 [Navigation and Display in Rhino](https://www.youtube.com/watch?v=io-dr3NdSaE&list=PLWIvZT_UEpWXp1ZYFiQ01w2nf4HApO09t&index=2)
 
+[Basic Starter projects](https://www.rhino3d.com/learn/?query=%20tag:%20basics&modal=null)
+
 ---
 ## MDes specific
 
