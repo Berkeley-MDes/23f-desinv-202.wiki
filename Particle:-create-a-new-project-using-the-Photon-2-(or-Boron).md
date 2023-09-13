@@ -1,6 +1,10 @@
 ### Project setup:
 
 1. open up VS Code
+1. open Particle Workbench
+1. click on "Install toolchain"
+1. click the topmost deviceOS revision (includes p2 which stands for Photon2)
+1. click "ok"
 1. type command-shift-p
 1. type "particle" and navigate to the option labeled "Particle: Create New Project"
 1. locate an area on your project to install the project folder structure
