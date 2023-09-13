@@ -16,7 +16,7 @@
 1. enter project name, then type `enter`
 1. (navigate to 'ok', then) type enter
 1. using the explorer panel, open up the `/src` directory to expose the contents of the `.ino` file, and select it
-1. edit your `.ino` file 
+1. edit your `.ino` file (i.e., write your application)
 
 ### Compiling / Flashing:
 
