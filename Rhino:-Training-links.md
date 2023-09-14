@@ -7,19 +7,15 @@
 
 [Navigation and Display in Rhino](https://www.youtube.com/watch?v=io-dr3NdSaE&list=PLWIvZT_UEpWXp1ZYFiQ01w2nf4HApO09t&index=2)
 
----
 ## MDes specific
 
 [Kyle Steinfeld's Rhino Tutorials](https://bcourses.berkeley.edu/courses/1494911) (architecture focused)
 
----
 ## Rhino 7
 
 [Introducing Rhino 7](https://www.linkedin.com/learning/introducing-rhino-7/quick-start?u=42798068)
 
 [Rhino 7 essential training](https://www.linkedin.com/learning/rhino-7-essential-training/rhino-essentials?u=42798068)
-
----
 
 ## Rhino general training
 
@@ -32,21 +28,15 @@
 
 [Rhino: Analysis and Modeling Techniques](https://www.linkedin.com/learning/rhino-analysis-and-modeling-techniques/get-great-rhino-models-every-time?u=42798068)
 
----
-
 ## Rhino and electronics
 
 [Rhino: Designing for Consumer Electronics](https://www.linkedin.com/learning/rhino-designing-for-consumer-electronics/welcome?u=42798068)
-
----
 
 ## Rhino and Architecture
 
 [Rhino: Architectural Interior & Detail](https://www.linkedin.com/learning/rhino-architectural-interior-detail/welcome?u=42798068)
 
 [Architectural Site & Envelope in Rhino](https://www.linkedin.com/learning/architectural-site-envelope-in-rhino/welcome?u=42798068)
-
----
 
 ## Rhino and Furniture 
 
@@ -57,8 +47,6 @@
 ## Grasshopper: Primer
 
 [The Grasshopper Primer, 3rd Edition](https://aae280.files.wordpress.com/2014/10/mode-lab-grasshopper-primer-third-edition.pdf)
-
----
 
 ## Grasshopper: LinkedIn learning
 
@@ -75,8 +63,6 @@
 [Learning Algorithmic Design with Grasshopper](https://www.linkedin.com/learning/learning-algorithmic-design-with-grasshopper/harnessing-the-power-of-parametric-design-in-grasshopper?u=42798068)
 
 [Grasshopper and Rhino: Python Scripting](https://www.linkedin.com/learning/grasshopper-and-rhino-python-scripting/welcome?u=42798068)
-
----
 
 ## Grasshopper: Rhino3d recommended basics
 
