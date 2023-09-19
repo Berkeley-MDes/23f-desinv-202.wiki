@@ -7,7 +7,7 @@ This tutorial assumes that you...
 <!--**Note:** these primers repeatedly refer to the _Command Palette_, which can be exposed in VS Code with the `command-shift-p` / `control-shift-p` key combo-->
 
 1. Open VS Code
-1. Type `command-shift-p` / `control-shift-p` to expose the command palette in VS Code.
+1. Use `command-shift-p` / `control-shift-p` to expose the command palette in VS Code.
 1. Type `Configure Project for Device`, then click this option after it has popped up in the palette
 1. Select your device OS (as of this writing, the current stable revision is `OS@5.4.1`; you'll want to make sure you see `p2` in the list).  The newest should appear at the top of the list.  Hit `enter`.
 1. select your device (`p2`) and hit `enter`.
