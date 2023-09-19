@@ -1,3 +1,7 @@
+This tutorial assumes that you...
+* Have VS Code installed
+* Have the Particle Workbench VS Code Extension installed
+
 ### Configure Particle Workbench for your device
 
 **Note:** these primers repeatedly refer to the _Command Palette_, which can be exposed in VS Code with the `command-shift-p` / `control-shift-p` key combo
