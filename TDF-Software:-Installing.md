@@ -27,8 +27,15 @@ Here’s how to install these useful VSCode extensions:
 
 #### p5js (Proce55ing)
 
-1. In VS Code, locate the `Extensions` panel
+1. In VS Code, locate the `Extensions` panel (the icon looks like this!) <img width="39" alt="image" src="https://github.com/Berkeley-MDes/desinv-202/assets/21287693/a66b2792-8f0c-40c8-98e0-0df17bfba486">
+
 1. search for and install "p5.vscode" (JS-based programming environment for interactive visual prototyping)
 1. after installation, click on the `DETAILS` tab and follow the instructions on creating your first test project.
+
+#### Particle Workbench
+
+1. In VS Code, locate the `Extensions` panel (the icon looks like this!) <img width="39" alt="image" src="https://github.com/Berkeley-MDes/desinv-202/assets/21287693/a66b2792-8f0c-40c8-98e0-0df17bfba486">
+1. search for "Particle Workbench" and install "Workbench" ("Extension pack for the Particle Workbench")
+
 
 #### More TBA
