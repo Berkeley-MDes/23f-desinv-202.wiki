@@ -1,6 +1,6 @@
 This tutorial assumes that you...
-* Have VS Code installed
-* Have the Particle Workbench VS Code Extension installed
+* Have [VS Code installed](https://github.com/Berkeley-MDes/desinv-202/wiki/TDF-Software:-Installing)
+* Have the [Particle Workbench VSCode Extension installed.](https://github.com/Berkeley-MDes/desinv-202/wiki/TDF-Software:-Installing#particle-workbench)
 
 ### Configure Particle Workbench for your device
 
