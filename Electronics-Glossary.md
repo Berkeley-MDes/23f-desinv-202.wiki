@@ -4,7 +4,7 @@
 
 <img src="https://core-electronics.com.au/media/catalog/product/cache/d5cf359726a1656c2b36f3682d3bbc67/p/a/particle-photon-2.jpg"  width="200" />
 
-This Particle Photon 2 will be your primary [microcontroller](https://www.electromaker.io/blog/article/what-is-a-microcontroller) for the course. The sensor kit includes some basic components and sensors.
+This Particle Photon 2 will be your primary [microcontroller](https://www.electromaker.io/blog/article/what-is-a-microcontroller) for the course. The [Edge ML sensor kit](https://store.particle.io/products/edge-ai-kit-for-photon-2?_pos=2&_sid=e2055d26a&_ss=r) includes some basic components and sensors.
 Click here to learn more from [the Photon 2 datasheet.](https://docs.particle.io/reference/datasheets/wi-fi/photon-2-datasheet/)
 
 ***
@@ -19,12 +19,15 @@ Click here to learn more from [the Photon 2 datasheet.](https://docs.particle.io
 Short USB-C to Micro USB cable. Enables you to connect the Particle Photon to a USB-C port. 
 
 
+<!--
 ### [Qwiic/Stemma Easy Connect Shield](https://www.adafruit.com/product/4515)
 <img src="https://cdn-shop.adafruit.com/970x728/4515-06.jpg" width="200" />
+
 
 * SparkFun Qwiic / Stemma QT FeatherWing
 * This is a _shield_ - a hardware device that can be mounted over the development board (i.e. stuck into the top of your microcontroller board) to increase its capabilities. 
 * You'll need to solder header pins to get started. 
+-->
 
 
 ### [Adalogger FeatherWing](https://www.adafruit.com/product/2922)
@@ -152,10 +155,12 @@ Short USB-C to Micro USB cable. Enables you to connect the Particle Photon to a 
 
 <img src="https://cdn-shop.adafruit.com/970x728/3595-06.jpg" width="200" />
 
+<!--
 ### [Stemma Cables - 3568 Mouser](https://www.mouser.com/ProductDetail/Adafruit/3568?qs=YCa%2FAAYMW03qDPB9bC1oXg%3D%3D)
 * STEMMA 6" connector cable
 
 <img src="https://m.media-amazon.com/images/I/51e8-3xhvVL._AC_UF894,1000_QL80_.jpg" width="200" />
+-->
 
 *** 
 # Output / Actuators
@@ -175,18 +180,19 @@ Short USB-C to Micro USB cable. Enables you to connect the Particle Photon to a 
 
 * Adafruit DRV2605L Haptic Motor Controller - STEMMA QT / Qwiic
 
-
 ### [Continuous Rotation Micro-Servo](https://www.adafruit.com/product/2442)
 
 <img src="https://cdn-shop.adafruit.com/970x728/2442-01.jpg" width="200" />
 
-* Continuous Rotation Micro Servo = smol spinny fan !!
+<!--
+* Continuous Rotation Micro Servo = smol motor !!
 
 ### [Micro Servo - 180 - High Torque](https://www.adafruit.com/product/2307)
 
 <img src="https://cdn-shop.adafruit.com/970x728/2307-00.jpg" width="200" />
+-->
 
-* 180 Micro Servo = smol spinny fan that can sweep 90 degrees in either direction (but not all the way around!)
+* 180 Micro Servo = smol motor that can sweep 90 degrees in either direction (but not all the way around!)
 
 ### [Monochrome 1.3" 128x64 OLED Graphic Display - STEMMA QT / Qwiic](https://www.adafruit.com/product/938)
 <img src="https://cdn-shop.adafruit.com/970x728/938-11.jpg" width="200" />
@@ -207,10 +213,16 @@ Short USB-C to Micro USB cable. Enables you to connect the Particle Photon to a 
 
 # Class Supplies
 
+### [Breadboard](https://www.adafruit.com/product/64)
+<img src="https://cdn-shop.adafruit.com/970x728/64-06.jpg" width="200" />
+
+* Breadboards allow us to quickly make a bunch of electronic connections with jumper wires (aka a circuit!).
+
 ### [Jumper Wires](https://www.mouser.com/ProductDetail/Adafruit/1957?qs=sGAEpiMZZMtyU1cDF2RqUKfg8pKi7bzllObnBe)
 <img src="https://m.media-amazon.com/images/I/71CBFij06mL.__AC_SX300_SY300_QL70_FMwebp_.jpg" width="200" />
 
 * Jumper wires are wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering.
+
 
 <!--
 ### [Boron LTE CAT-M1 for North America (BRN404X)](https://store.particle.io/collections/cellular/products/boron-lte-cat-m1-noram-with-ethersim-4th-gen)
@@ -219,5 +231,9 @@ Short USB-C to Micro USB cable. Enables you to connect the Particle Photon to a 
 * A microcontroller with Cellular [LTE] connectivity to the Particle Platform. Detethers microcontroller from Wi-Fi limitation.
 * Boron is Particle's flagship IoT Development Board for cellular-connected products. It runs on the Particle IoT Platform-as-a-Service — included for free for your first 100 devices — and includes a free global embedded SIM card and data plan.
 * TLDR: connect your microcontroller to the internet using cellular instead of wi-fi! cool! > -->
+
+
+
+
 
 
