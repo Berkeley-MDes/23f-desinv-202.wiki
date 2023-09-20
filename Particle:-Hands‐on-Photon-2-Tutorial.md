@@ -1,1 +1,1 @@
-[Available by clicking here!](https://github.com/loopstick/Photon2_Tutorial)
+[Click here to access this hands-on Photon 2 Tutorial using the Particle Web IDE, written by Sudhu](https://github.com/loopstick/Photon2_Tutorial)
