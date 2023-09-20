@@ -1,3 +1,5 @@
+[See this link for a Photon 2 Tutorial created by Sudhu.](https://github.com/loopstick/Photon2_Tutorial)
+
 ### Claim your device
 
 1. connect your Photon 2 to your computer via usb (you may need a dongle if you have a usb-c port)
