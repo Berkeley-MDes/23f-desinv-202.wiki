@@ -1,3 +1,5 @@
+[See this link for a Photon 2 Tutorial created by Sudhu.](https://github.com/loopstick/Photon2_Tutorial)
+
 This tutorial assumes that you...
 * Have [VS Code installed](https://github.com/Berkeley-MDes/desinv-202/wiki/TDF-Software:-Installing)
 * Have the [Particle Workbench VSCode Extension installed.](https://github.com/Berkeley-MDes/desinv-202/wiki/TDF-Software:-Installing#particle-workbench)
