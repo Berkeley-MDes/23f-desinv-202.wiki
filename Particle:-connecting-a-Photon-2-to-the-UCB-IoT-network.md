@@ -18,7 +18,7 @@
 1. in the left sidebar, click the "Particle Workbench" icon 
 <br><br><img width="300" alt="particle workbench icon" src="https://github.com/Berkeley-MDes/desinv-202/assets/2237372/8b6ca1b1-d9ab-4303-b976-e918bc77ebb1">
 
-1. click on serial monitor
+1. Use cmd+shift+P to open the Command Palette, then type "Serial Monitor" - click on "Particle: Serial Monitor" to open the Serial Monitor. 
 1. select the serial port of your device (which will have "particle" in the name) 
 <br><br><img width="500" alt="serial port select" src="https://github.com/Berkeley-MDes/desinv-202/assets/2237372/499ab3e2-5fea-48be-a5d8-f8e6e0c7bad3">
 
