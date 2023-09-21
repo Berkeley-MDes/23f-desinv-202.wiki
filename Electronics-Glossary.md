@@ -116,7 +116,6 @@ Short USB-C to Micro USB cable. Enables you to connect the Particle Photon to a 
 
 ### [Relay Board](https://www.adafruit.com/product/3191)
 <img src="https://cdn-shop.adafruit.com/970x728/3191-04.jpg" width="200" />
-* You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started. 
 
 * Power Relay FeatherWing
 * Gives you the power to turn on / off lamps, fans, solenoids, and other small appliances that run on up to 250VAC or DC power using any Feather board.
@@ -148,7 +147,9 @@ Short USB-C to Micro USB cable. Enables you to connect the Particle Photon to a 
 
 ### [3V Ultrasonic Sensor](https://www.adafruit.com/product/4007)
 <img src="https://cdn-shop.adafruit.com/970x728/4007-00.jpg" width="200" />
+
 * 3-5V Ultrasonic Distance Sensor - HC-SR04 compatible - RCWL-1601
+
 * Detects distance!
 
 
@@ -170,6 +171,7 @@ Short USB-C to Micro USB cable. Enables you to connect the Particle Photon to a 
 
 ### [8-Channel PWM or Servo FeatherWing](https://www.adafruit.com/product/2928)
 <img src="https://cdn-shop.adafruit.com/970x728/2928-15.jpg" width="200" />
+
 * You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started. 
 
 
