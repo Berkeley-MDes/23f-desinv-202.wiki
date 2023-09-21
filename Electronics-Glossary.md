@@ -209,6 +209,8 @@ Short USB-C to Micro USB cable. Enables you to connect the Particle Photon to a 
 
 * I2C or SPI. The OLED itself requires a 3.3V power supply and 3.3V logic levels
 * It's a little screen! You can display little graphics! 
+* You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started. 
+
 
 ### [Dotstar FeatherWing - Adafruit 3449](https://www.adafruit.com/product/3449)
 
@@ -216,6 +218,7 @@ Short USB-C to Micro USB cable. Enables you to connect the Particle Photon to a 
 
 * RGB LED matrix
 * Light up rainbow pixel display! Wow!
+* You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started. 
 
 
 ***
