@@ -26,7 +26,7 @@ Short USB-C to Micro USB cable. Enables you to connect the Particle Photon to a 
 
 * SparkFun Qwiic / Stemma QT FeatherWing
 * This is a _shield_ - a hardware device that can be mounted over the development board (i.e. stuck into the top of your microcontroller board) to increase its capabilities. 
-* You'll need to solder header pins to get started. 
+* You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started. 
 -->
 
 
@@ -34,7 +34,7 @@ Short USB-C to Micro USB cable. Enables you to connect the Particle Photon to a 
 <img src="https://cdn-shop.adafruit.com/970x728/2922-06.jpg" width="200" />
 
 * [Adafruit's "Feather Wings"](https://learn.adafruit.com/adafruit-feather/overview) are "daughter boards" (aka shields, breakout boards) that add capabilities to "Feathers" (aka microcontroller main-boards) 
-* You'll need to solder header pins to use them. 
+* You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to use them. 
 * The Adalogger FeatherWing adds both a battery-backed Real Time Clock and micro SD card storage to any Feather main board.
 
 
@@ -48,7 +48,7 @@ Short USB-C to Micro USB cable. Enables you to connect the Particle Photon to a 
 <img src="https://cdn-shop.adafruit.com/970x728/2890-09.jpg" width="200" />
 
 * You can stack a Feather and another board on top of the Doubler, so you can work with both boards simultaneously side-by-side.
-* You'll need to solder on the female headers and/or stacking headers
+* You'll need to [solder](https://www.youtube.com/shorts/ZwZ93rNy1ks) on the female headers and/or stacking headers
 
 
 ***
