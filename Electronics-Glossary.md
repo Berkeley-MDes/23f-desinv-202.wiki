@@ -116,9 +116,11 @@ Short USB-C to Micro USB cable. Enables you to connect the Particle Photon to a 
 
 ### [Relay Board](https://www.adafruit.com/product/3191)
 <img src="https://cdn-shop.adafruit.com/970x728/3191-04.jpg" width="200" />
+* You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started. 
 
 * Power Relay FeatherWing
 * Gives you the power to turn on / off lamps, fans, solenoids, and other small appliances that run on up to 250VAC or DC power using any Feather board.
+* You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started. 
 
 
 ***
@@ -152,6 +154,7 @@ Short USB-C to Micro USB cable. Enables you to connect the Particle Photon to a 
 
 ### [Proximity, Gesture, Light, Color Sensor](https://www.adafruit.com/product/3595)
 * Adafruit APDS9960 Proximity, Light, RGB, and Gesture Sensor - STEMMA QT / Qwiic
+* You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started. 
 
 <img src="https://cdn-shop.adafruit.com/970x728/3595-06.jpg" width="200" />
 
@@ -167,6 +170,7 @@ Short USB-C to Micro USB cable. Enables you to connect the Particle Photon to a 
 
 ### [8-Channel PWM or Servo FeatherWing](https://www.adafruit.com/product/2928)
 <img src="https://cdn-shop.adafruit.com/970x728/2928-15.jpg" width="200" />
+* You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started. 
 
 
 ### [Vibration Motor](https://www.adafruit.com/product/1201)
@@ -177,6 +181,7 @@ Short USB-C to Micro USB cable. Enables you to connect the Particle Photon to a 
 
 ### [Haptic Motor Controller](https://www.adafruit.com/product/2305)
 <img src="https://cdn-shop.adafruit.com/145x109/2305-07.jpg" width="200" />
+* You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started. 
 
 * Adafruit DRV2605L Haptic Motor Controller - STEMMA QT / Qwiic
 
