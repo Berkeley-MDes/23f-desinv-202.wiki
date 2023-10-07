@@ -4,4 +4,4 @@
 
 ---
 
-Photon2 tutorials: Step-by-step w/ specific hardware configurations
+### Photon2 tutorials: Step-by-step w/ specific hardware configurations
