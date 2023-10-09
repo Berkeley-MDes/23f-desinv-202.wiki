@@ -18,4 +18,4 @@
 
 #### [FSR -> LED color](https://github.com/Berkeley-MDes/tdf-fa23-equilet/blob/main/project_demonstrables/particle_workbench/fsr_to_ledcolor/README.md)
   - **Description:** apply continuous pressure onto an FSR, yielding different color fading in an RGB LED
-  - **Download** associated files [here]()
+  - **Download** associated files [here](https://github.com/Berkeley-MDes/desinv-202/releases/download/1.4.3/fsr_to_ledcolor.zip)
