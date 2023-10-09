@@ -4,6 +4,8 @@
 
 <img src="https://core-electronics.com.au/media/catalog/product/cache/d5cf359726a1656c2b36f3682d3bbc67/p/a/particle-photon-2.jpg"  width="200" />
 
+
+
 This Particle Photon 2 will be your primary [microcontroller](https://www.electromaker.io/blog/article/what-is-a-microcontroller) for the course. Click here to learn more from [the Photon 2 datasheet.](https://docs.particle.io/reference/datasheets/wi-fi/photon-2-datasheet/)The [Edge ~ML~ AI sensor kit](https://docs.particle.io/reference/datasheets/accessories/edge-ml-kit/) includes some basic components and sensors to use with the Photon2.
 
 
@@ -22,7 +24,8 @@ Short USB-C to Micro USB cable. Enables you to connect the Particle Photon to a 
 
 ### [Qwiic/Stemma Easy Connect Shield](https://www.adafruit.com/product/4515)
 <img src="https://cdn-shop.adafruit.com/970x728/4515-06.jpg" width="200" />
-
+<img src="https://github.com/tj60647/images/blob/main/20231009_123212-EDIT.jpg"  width="200" />
+<img src="https://github.com/tj60647/images/blob/main/20231009_123212-EDIT.jpg"  width="200" />
 
 * SparkFun Qwiic / Stemma QT FeatherWing
 * This is a _shield_ - a hardware device that can be mounted over the development board (i.e. stuck into the top of your microcontroller board) to increase its capabilities. 
