@@ -8,6 +8,14 @@
 
 ### Supplementary Tutorials: Step-by-step w/ specific hardware configurations
 
-- [Button -> LED pulse rate](https://github.com/Berkeley-MDes/tdf-fa23-equilet/tree/main/project_demonstrables/particle_workbench/button_led_pulse#readme): Press a button to change the blinking period of an LED.  Download associated files [here](https://github.com/Berkeley-MDes/desinv-202/releases/download/1.4.1/button_led_pulse.zip)
-- [Accel -> Servo](https://github.com/Berkeley-MDes/tdf-fa23-equilet/blob/main/project_demonstrables/particle_workbench/accel_to_servo/README.md): Orient an accelerometer to change the position of a servo motor
-- [FSR -> LED color](https://github.com/Berkeley-MDes/tdf-fa23-equilet/blob/main/project_demonstrables/particle_workbench/fsr_to_ledcolor/README.md): apply continuous pressure onto an FSR, yielding different color fading in an RGB LED
+#### [Button -> LED pulse rate](https://github.com/Berkeley-MDes/tdf-fa23-equilet/tree/main/project_demonstrables/particle_workbench/button_led_pulse#readme)
+  - **Description:** Press a button to change the blinking period of an LED.  
+  - **Download** associated files [here](https://github.com/Berkeley-MDes/desinv-202/releases/download/1.4.1/button_led_pulse.zip)
+
+#### [Accel -> Servo](https://github.com/Berkeley-MDes/tdf-fa23-equilet/blob/main/project_demonstrables/particle_workbench/accel_to_servo/README.md)
+  - **Description:** Orient an accelerometer to change the position of a servo motor
+  - **Download** associated files [here]()
+
+#### [FSR -> LED color](https://github.com/Berkeley-MDes/tdf-fa23-equilet/blob/main/project_demonstrables/particle_workbench/fsr_to_ledcolor/README.md)
+  - **Description:** apply continuous pressure onto an FSR, yielding different color fading in an RGB LED
+  - **Download** associated files [here]()
