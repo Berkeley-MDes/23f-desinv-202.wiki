@@ -24,12 +24,13 @@ Short USB-C to Micro USB cable. Enables you to connect the Particle Photon to a 
 
 ### [Qwiic/Stemma Easy Connect Shield](https://www.adafruit.com/product/4515)
 <img src="https://cdn-shop.adafruit.com/970x728/4515-06.jpg" width="200" />
-<img src="https://github.com/tj60647/images/blob/main/20231009_123212-EDIT.jpg"  width="200" />
-<img src="https://github.com/tj60647/images/blob/main/20231009_123212-EDIT.jpg"  width="200" />
+<img src="https://github.com/tj60647/images/blob/main/20231009_123212-EDIT.jpg"  width="150" />
+<img src="https://github.com/tj60647/images/blob/main/20231009_123226-EDIT.jpg"  width="150" />
+<img src="https://github.com/tj60647/images/blob/main/20231009_123238-EDIT.jpg"  width="150" />
 
 * SparkFun Qwiic / Stemma QT FeatherWing
 * This is a _shield_ - a hardware device that can be mounted over the development board (i.e. stuck into the top of your microcontroller board) to increase its capabilities. 
-* You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started. 
+* You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started, these photos show recommended header pin orientation. 
 
 
 
