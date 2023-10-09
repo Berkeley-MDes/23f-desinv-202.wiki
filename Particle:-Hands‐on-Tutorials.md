@@ -1,7 +1,11 @@
-- [Intro Photon 2 Tutorial using the Particle Web IDE](https://github.com/loopstick/Photon2_Tutorial), written by Sudhu
+### Introductory Tutorials
 
-- [Intro Photon 2 Tutorial using Particle Workbench & VS Code](https://github.com/Berkeley-MDes/tdf-fa23-equilet/blob/main/_pw_tutorial/_readme.md), written by Jeff
+- [Intro Photon 2 Tutorial](https://github.com/loopstick/Photon2_Tutorial) using the Particle Web IDE, written by Sudhu
+
+- [Introductory Particle Workbench Tutorial](https://github.com/Berkeley-MDes/tdf-fa23-equilet/blob/main/_pw_tutorial/_readme.md) using the Photon 2 & VS Code, written by Jeff
 
 ---
 
-### Photon2 tutorials: Step-by-step w/ specific hardware configurations
+### Supplementary Tutorials: Step-by-step w/ specific hardware configurations
+
+- 
