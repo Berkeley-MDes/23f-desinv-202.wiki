@@ -19,7 +19,7 @@ This Particle Photon 2 will be your primary [microcontroller](https://www.electr
 Short USB-C to Micro USB cable. Enables you to connect the Particle Photon to a USB-C port. 
 
 
-<!--
+
 ### [Qwiic/Stemma Easy Connect Shield](https://www.adafruit.com/product/4515)
 <img src="https://cdn-shop.adafruit.com/970x728/4515-06.jpg" width="200" />
 
@@ -27,7 +27,7 @@ Short USB-C to Micro USB cable. Enables you to connect the Particle Photon to a 
 * SparkFun Qwiic / Stemma QT FeatherWing
 * This is a _shield_ - a hardware device that can be mounted over the development board (i.e. stuck into the top of your microcontroller board) to increase its capabilities. 
 * You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started. 
--->
+
 
 
 ### [Adalogger FeatherWing](https://www.adafruit.com/product/2922)
