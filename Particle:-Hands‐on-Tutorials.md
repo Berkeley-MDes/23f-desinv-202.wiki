@@ -8,4 +8,6 @@
 
 ### Supplementary Tutorials: Step-by-step w/ specific hardware configurations
 
-- 
+- [Button -> LED pulse rate](https://github.com/Berkeley-MDes/tdf-fa23-equilet/tree/main/project_demonstrables/particle_workbench/button_led_pulse#readme): Press a button to change the blinking period of an LED
+- [Accel -> Servo](https://github.com/Berkeley-MDes/tdf-fa23-equilet/blob/main/project_demonstrables/particle_workbench/accel_to_servo/README.md): Orient an accelerometer to change the position of a servo motor
+- [FSR -> LED color](https://github.com/Berkeley-MDes/tdf-fa23-equilet/blob/main/project_demonstrables/particle_workbench/fsr_to_ledcolor/README.md): apply continuous pressure onto an FSR, yielding different color fading in an RGB LED
