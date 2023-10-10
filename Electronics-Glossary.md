@@ -188,7 +188,7 @@ Short USB-C to Micro USB cable. Enables you to connect the Particle Photon to a 
 
 ### [Proximity, Gesture, Light, Color Sensor](https://www.adafruit.com/product/3595)
 * Adafruit APDS9960 Proximity, Light, RGB, and Gesture Sensor - STEMMA QT / Qwiic
-* You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started. 
+<!-- * You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started. -->
 
 <img src="https://cdn-shop.adafruit.com/970x728/3595-06.jpg" width="200" />
 
@@ -219,7 +219,7 @@ Short USB-C to Micro USB cable. Enables you to connect the Particle Photon to a 
 
 * Adafruit DRV2605L Haptic Motor Controller - STEMMA QT / Qwiic
 
-* You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started. 
+<!-- * You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started. -->
 
 
 
