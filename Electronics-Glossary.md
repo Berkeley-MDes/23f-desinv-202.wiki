@@ -49,8 +49,6 @@ This can detect the presence of various combustible gasses. Note - this requires
 
 Short USB-C to Micro USB cable. Enables you to connect the Particle Photon to a USB-C port. 
 
-
-
 ### [Qwiic/Stemma Easy Connect Shield](https://www.adafruit.com/product/4515)
 <img src="https://cdn-shop.adafruit.com/970x728/4515-06.jpg" width="200" />
 <img src="https://github.com/tj60647/images/blob/main/20231009_123212-EDIT.jpg"  width="150" />
@@ -60,6 +58,48 @@ Short USB-C to Micro USB cable. Enables you to connect the Particle Photon to a 
 * SparkFun Qwiic / Stemma QT FeatherWing
 * This is a _shield_ - a hardware device that can be mounted over the development board (i.e. stuck into the top of your microcontroller board) to increase its capabilities. 
 * You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started, these photos show recommended header pin orientation. 
+
+
+### [Stemma QT Cables](https://www.adafruit.com/product/4399)
+
+* STEMMA 6" connector cable
+
+<img src="https://m.media-amazon.com/images/I/51e8-3xhvVL._AC_UF894,1000_QL80_.jpg" width="200" />
+
+* Use these cables to connect sensors breakout boards to the SparkFun Qwiic Shield/Featherwing (above)
+
+* breakout boards to use with the SparkFun Qwiic Shield/Featherwing below
+
+### [Monochrome 1.3" 128x64 OLED Graphic Display - STEMMA QT / Qwiic](https://www.adafruit.com/product/938)
+<img src="https://cdn-shop.adafruit.com/970x728/938-11.jpg" width="200" />
+
+* I2C or SPI. The OLED itself requires a 3.3V power supply and 3.3V logic levels
+* It's a little screen! You can display little graphics! 
+<!-- * You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started. -->
+
+
+### [Proximity, Gesture, Light, Color Sensor](https://www.adafruit.com/product/3595)
+* Adafruit APDS9960 Proximity, Light, RGB, and Gesture Sensor - STEMMA QT / Qwiic
+<!-- * You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started. -->
+
+<img src="https://cdn-shop.adafruit.com/970x728/3595-06.jpg" width="200" />
+
+
+### [Haptic Motor Controller](https://www.adafruit.com/product/2305)
+<img src="https://cdn-shop.adafruit.com/145x109/2305-07.jpg" width="200" />
+
+* Adafruit DRV2605L Haptic Motor Controller - STEMMA QT / Qwiic
+
+<!-- * You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started. -->
+
+
+### [Vibration Motor](https://www.adafruit.com/product/1201)
+
+<img src="https://cdn-shop.adafruit.com/970x728/1201-01.jpg" width="200" />
+
+* It vibrates!
+
+* works great with the haptic motor controller!
 
 
 
@@ -186,18 +226,6 @@ Short USB-C to Micro USB cable. Enables you to connect the Particle Photon to a 
 * Detects distance!
 
 
-### [Proximity, Gesture, Light, Color Sensor](https://www.adafruit.com/product/3595)
-* Adafruit APDS9960 Proximity, Light, RGB, and Gesture Sensor - STEMMA QT / Qwiic
-<!-- * You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started. -->
-
-<img src="https://cdn-shop.adafruit.com/970x728/3595-06.jpg" width="200" />
-
-<!--
-### [Stemma Cables - 3568 Mouser](https://www.mouser.com/ProductDetail/Adafruit/3568?qs=YCa%2FAAYMW03qDPB9bC1oXg%3D%3D)
-* STEMMA 6" connector cable
-
-<img src="https://m.media-amazon.com/images/I/51e8-3xhvVL._AC_UF894,1000_QL80_.jpg" width="200" />
--->
 
 *** 
 # Output / Actuators
@@ -207,19 +235,6 @@ Short USB-C to Micro USB cable. Enables you to connect the Particle Photon to a 
 
 * You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started. 
 
-
-### [Vibration Motor](https://www.adafruit.com/product/1201)
-
-<img src="https://cdn-shop.adafruit.com/970x728/1201-01.jpg" width="200" />
-
-* It vibrates!
-
-### [Haptic Motor Controller](https://www.adafruit.com/product/2305)
-<img src="https://cdn-shop.adafruit.com/145x109/2305-07.jpg" width="200" />
-
-* Adafruit DRV2605L Haptic Motor Controller - STEMMA QT / Qwiic
-
-<!-- * You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started. -->
 
 
 
@@ -237,13 +252,6 @@ Short USB-C to Micro USB cable. Enables you to connect the Particle Photon to a 
 
 * 180 Micro Servo = smol motor that can sweep 90 degrees in either direction (but not all the way around!)-->
 
-### [Monochrome 1.3" 128x64 OLED Graphic Display - STEMMA QT / Qwiic](https://www.adafruit.com/product/938)
-<img src="https://cdn-shop.adafruit.com/970x728/938-11.jpg" width="200" />
-
-* I2C or SPI. The OLED itself requires a 3.3V power supply and 3.3V logic levels
-* It's a little screen! You can display little graphics! 
-* You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started. 
-
 
 ### [Dotstar FeatherWing - Adafruit 3449](https://www.adafruit.com/product/3449)
 
@@ -252,7 +260,6 @@ Short USB-C to Micro USB cable. Enables you to connect the Particle Photon to a 
 * RGB LED matrix
 * Light up rainbow pixel display! Wow!
 * You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started. 
-
 
 ***
 
