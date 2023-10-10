@@ -113,7 +113,7 @@ Short USB-C to Micro USB cable. Enables you to connect the Particle Photon to a 
 ### [SD Card - Amazon SanDisk 32GB](https://www.amazon.com/SanDisk-Ultra-microSDXC-Memory-Adapter/dp/B073JWXGNT)
 * µSD card
 
-<img src="https://m.media-amazon.com/images/I/61wtfkbzUIL.__AC_SY300_SX300_QL70_FMwebp_.jpg" width="200" />
+<img src="https://m.media-amazon.com/images/I/61wtfkbzUIL.__AC_SY300_SX300_QL70_FMwebp_.jpg" width="100" />
 
 
 ### [FeatherWing Doubler](https://www.adafruit.com/product/2890)
