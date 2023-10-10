@@ -69,7 +69,7 @@ Short USB-C to Micro USB cable. Enables you to connect the Particle Photon to a 
 
 * STEMMA 6" connector cable
 
-* Use these cables to connect sensors breakout boards to the SparkFun Qwiic Shield/Featherwing 
+* Use these cables to connect sensor boards to the SparkFun Qwiic Shield/Featherwing 
 
 
 ### [Monochrome 1.3" 128x64 OLED Graphic Display - STEMMA QT / Qwiic](https://www.adafruit.com/product/938)
