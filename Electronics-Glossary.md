@@ -25,7 +25,7 @@ The sensors in this kit includes...
 
 
 ### [A Loudness Sensor](https://docs.particle.io/reference/datasheets/accessories/edge-ml-kit/#loudness-sensor-with-lm2904-opamp)
-<img src="https://docs.particle.io/assets/images/edge-kit/loudness-2.jpeg" />
+<img src="https://docs.particle.io/assets/images/edge-kit/loudness-2.jpeg" width="200" />
 
 ### [A Gas Sensor](https://docs.particle.io/reference/datasheets/accessories/edge-ml-kit/#mq2-gas-sensor-for-lpg-i-butane-propane-methane-alcohol)
 <img src="https://docs.particle.io/assets/images/edge-kit/mq2-1.jpeg" width="150" />
