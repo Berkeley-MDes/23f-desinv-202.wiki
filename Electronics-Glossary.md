@@ -186,13 +186,6 @@ Short USB-C to Micro USB cable. Enables you to connect the Particle Photon to a 
 
 <img src="https://a.pololu-files.com/picture/0J4597.600x480.jpg?0761d0776e6321d47d359794ba1bff07" width="200" />
 
-### [Relay Board](https://www.adafruit.com/product/3191)
-<img src="https://cdn-shop.adafruit.com/970x728/3191-04.jpg" width="200" />
-
-* Power Relay FeatherWing
-* Gives you the power to turn on / off lamps, fans, solenoids, and other small appliances that run on up to 250VAC or DC power using any Feather board.
-* You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started. 
-
 
 ***
 # Input (Sensors, etc.)
@@ -258,6 +251,14 @@ Short USB-C to Micro USB cable. Enables you to connect the Particle Photon to a 
 
 * RGB LED matrix
 * Light up rainbow pixel display! Wow!
+* You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started. 
+
+
+### [Relay Board](https://www.adafruit.com/product/3191)
+<img src="https://cdn-shop.adafruit.com/970x728/3191-04.jpg" width="200" />
+
+* Power Relay FeatherWing
+* Gives you the power to turn on / off lamps, fans, solenoids, and other small appliances that run on up to 250VAC or DC power using any Feather board.
 * You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started. 
 
 ***
