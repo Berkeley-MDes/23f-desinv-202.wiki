@@ -59,16 +59,18 @@ Short USB-C to Micro USB cable. Enables you to connect the Particle Photon to a 
 * This is a _shield_ - a hardware device that can be mounted over the development board (i.e. stuck into the top of your microcontroller board) to increase its capabilities. 
 * You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started, these photos show recommended header pin orientation. 
 
+* breakout boards to use with the SparkFun Qwiic Shield/Featherwing below
+
 
 ### [Stemma QT Cables](https://www.adafruit.com/product/4399)
 
+<!-- <img src="https://m.media-amazon.com/images/I/51e8-3xhvVL._AC_UF894,1000_QL80_.jpg" width="200" /> -->
+<img src="https://cdn-shop.adafruit.com/970x728/4399-00.jpg" width="200" />
+
 * STEMMA 6" connector cable
 
-<img src="https://m.media-amazon.com/images/I/51e8-3xhvVL._AC_UF894,1000_QL80_.jpg" width="200" />
+* Use these cables to connect sensors breakout boards to the SparkFun Qwiic Shield/Featherwing 
 
-* Use these cables to connect sensors breakout boards to the SparkFun Qwiic Shield/Featherwing (above)
-
-* breakout boards to use with the SparkFun Qwiic Shield/Featherwing below
 
 ### [Monochrome 1.3" 128x64 OLED Graphic Display - STEMMA QT / Qwiic](https://www.adafruit.com/product/938)
 <img src="https://cdn-shop.adafruit.com/970x728/938-11.jpg" width="200" />
@@ -78,20 +80,17 @@ Short USB-C to Micro USB cable. Enables you to connect the Particle Photon to a 
 <!-- * You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started. -->
 
 
-### [Proximity, Gesture, Light, Color Sensor](https://www.adafruit.com/product/3595)
-* Adafruit APDS9960 Proximity, Light, RGB, and Gesture Sensor - STEMMA QT / Qwiic
+### [Adafruit APDS9960 Proximity, Light, RGB, and Gesture Sensor - STEMMA QT / Qwiic](https://www.adafruit.com/product/3595)
 <!-- * You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started. -->
 
 <img src="https://cdn-shop.adafruit.com/970x728/3595-06.jpg" width="200" />
 
 
-### [Haptic Motor Controller](https://www.adafruit.com/product/2305)
+### [Adafruit DRV2605L Haptic Motor Controller - STEMMA QT / Qwiic](https://www.adafruit.com/product/2305)
 <img src="https://cdn-shop.adafruit.com/145x109/2305-07.jpg" width="200" />
 
-* Adafruit DRV2605L Haptic Motor Controller - STEMMA QT / Qwiic
-
 <!-- * You'll need to [solder header pins](https://www.youtube.com/shorts/ZwZ93rNy1ks) to get started. -->
-
+ * control a vibrating motor for haptic feedback!
 
 ### [Vibration Motor](https://www.adafruit.com/product/1201)
 
