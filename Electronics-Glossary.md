@@ -6,7 +6,36 @@
 
 
 
-This Particle Photon 2 will be your primary [microcontroller](https://www.electromaker.io/blog/article/what-is-a-microcontroller) for the course. Click here to learn more from [the Photon 2 datasheet.](https://docs.particle.io/reference/datasheets/wi-fi/photon-2-datasheet/)The [Edge ~ML~ AI sensor kit](https://docs.particle.io/reference/datasheets/accessories/edge-ml-kit/) includes some basic components and sensors to use with the Photon2.
+This Particle Photon 2 will be your primary [microcontroller](https://www.electromaker.io/blog/article/what-is-a-microcontroller) for the course. Click here to learn more from [the Photon 2 datasheet.](https://docs.particle.io/reference/datasheets/wi-fi/photon-2-datasheet/)
+
+The [Edge ~ML~ AI sensor kit](https://docs.particle.io/reference/datasheets/accessories/edge-ml-kit/) includes some basic components and sensors to use with the Photon2.
+The sensors in this kit includes...
+
+###[A Tiny Microphone](https://docs.particle.io/reference/datasheets/accessories/edge-ml-kit/#pdm-mems-microphone)
+
+<img src="https://docs.particle.io/assets/images/edge-kit/mic-1.jpeg" width="200" />
+
+
+###[A Vibration Sensor](https://docs.particle.io/reference/datasheets/accessories/edge-ml-kit/#sw18020p-vibration-sensor)
+<img src="https://docs.particle.io/assets/images/edge-kit/vibration.jpeg" width="200" />
+
+
+###[An IR Distance Sensor](https://docs.particle.io/reference/datasheets/accessories/edge-ml-kit/#gp2y0a710k0f-100-550cm-ir-distance-sensor)
+<img src="https://docs.particle.io/assets/images/edge-kit/distance-1.jpeg" width="200" />
+
+
+###[A Loudness Sensor](https://docs.particle.io/reference/datasheets/accessories/edge-ml-kit/#loudness-sensor-with-lm2904-opamp)
+<img src="https://docs.particle.io/assets/images/edge-kit/loudness-2.jpeg" />
+
+###[A Gas Sensor](https://docs.particle.io/reference/datasheets/accessories/edge-ml-kit/#mq2-gas-sensor-for-lpg-i-butane-propane-methane-alcohol)
+<img src="https://docs.particle.io/assets/images/edge-kit/mq2-1.jpeg" width="150" />
+<img src="https://docs.particle.io/assets/images/edge-kit/mq2-2.jpeg" width="150" />
+
+This can detect the presence of various combustible gasses. Note - this requires 5V. See the link for more details!
+
+###[A PIR Motion Sensor](https://docs.particle.io/reference/datasheets/accessories/edge-ml-kit/#hc-sr501-pir-motion-sensor)
+<img src="https://docs.particle.io/assets/images/edge-kit/pir-1.jpeg" width="200" />
+
 
 
 ***
@@ -198,15 +227,15 @@ Short USB-C to Micro USB cable. Enables you to connect the Particle Photon to a 
 
 <img src="https://cdn-shop.adafruit.com/970x728/2442-01.jpg" width="200" />
 
-<!--
-* Continuous Rotation Micro Servo = smol motor !!
 
-### [Micro Servo - 180 - High Torque](https://www.adafruit.com/product/2307)
+* Continuous Rotation Micro Servo = smol motor that can spin all the way around!!
+
+<!--### [Micro Servo - 180 - High Torque](https://www.adafruit.com/product/2307)
 
 <img src="https://cdn-shop.adafruit.com/970x728/2307-00.jpg" width="200" />
--->
 
-* 180 Micro Servo = smol motor that can sweep 90 degrees in either direction (but not all the way around!)
+
+* 180 Micro Servo = smol motor that can sweep 90 degrees in either direction (but not all the way around!)-->
 
 ### [Monochrome 1.3" 128x64 OLED Graphic Display - STEMMA QT / Qwiic](https://www.adafruit.com/product/938)
 <img src="https://cdn-shop.adafruit.com/970x728/938-11.jpg" width="200" />
