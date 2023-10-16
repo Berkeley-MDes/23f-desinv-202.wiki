@@ -19,3 +19,7 @@
 #### [FSR -> LED color](https://github.com/Berkeley-MDes/tdf-fa23-equilet/blob/main/project_demonstrables/particle_workbench/fsr_to_ledcolor/README.md)
   - **Description:** apply continuous pressure onto an FSR, yielding different color fading in an RGB LED
   - **Download** associated files [here](https://github.com/Berkeley-MDes/desinv-202/releases/download/1.4.3/fsr_to_ledcolor.zip)
+
+#### [Button Send on change](https://github.com/Berkeley-MDes/tdf-fa23-equilet/blob/main/project_demonstrables/particle_workbench/basic_button_soc/README.md)
+  - **Description:** Send a value to the Particle cloud only when a value changes within a `loop()`
+  - **Download** associated files [here](https://github.com/Berkeley-MDes/desinv-202/releases/download/1.4.4/basic_button_soc.zip)
