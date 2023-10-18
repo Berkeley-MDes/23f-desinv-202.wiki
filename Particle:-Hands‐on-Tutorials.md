@@ -24,5 +24,11 @@
   - **Description:** Send a value to the Particle cloud only when a value changes within a `loop()`
   - **Download** associated files [here](https://github.com/Berkeley-MDes/desinv-202/releases/download/1.4.4/basic_button_soc.zip)
 
+#### [Potentiometer -> OLED](https://github.com/Berkeley-MDes/tdf-fa23-equilet/blob/main/project_demonstrables/particle_workbench/potentiometer_to_oled/README.md)
+  - **Description:** Display the value of a potentiometer on an OLED screen via the I2C bus
+  - **Download** associated files [here](https://github.com/Berkeley-MDes/desinv-202/releases/download/1.4.5/potentiometer_to_oled.zip)
+
+---
+
 #### [Publish & Subscribe](https://github.com/loopstick/Photon2_Tutorial/blob/main/Particle_PublishSubscribe/readme.md)
   - **Description:** a very basic publish + subscribe demonstration using 2 photons claimed on the same account.
