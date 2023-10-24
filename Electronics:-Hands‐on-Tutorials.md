@@ -1,4 +1,4 @@
-### Introductory Tutorials
+### Introductory [Particle.io](https://www.particle.io/) Tutorials
 
 - [Intro Photon 2 Tutorial](https://github.com/loopstick/Photon2_Tutorial) using the Particle Web IDE, written by Sudhu
 
@@ -6,7 +6,7 @@
 
 ---
 
-### Supplementary Tutorials: Step-by-step w/ specific hardware configurations
+### Supplementary [Particle.io](https://www.particle.io/) Tutorials: Step-by-step w/ specific hardware configurations
 
 #### [Button -> LED pulse rate](https://github.com/Berkeley-MDes/tdf-fa23-equilet/tree/main/project_demonstrables/particle_workbench/button_led_pulse#readme)
   - **Description:** Press a button to change the blinking period of an LED.  
