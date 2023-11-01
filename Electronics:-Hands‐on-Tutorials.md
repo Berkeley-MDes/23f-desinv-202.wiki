@@ -28,6 +28,9 @@
   - **Description:** Display the value of a potentiometer on an OLED screen via the I2C bus
   - **Download** associated files [here](https://github.com/Berkeley-MDes/desinv-202/releases/download/1.4.5/potentiometer_to_oled.zip)
 
+#### [Publish/Subsribe introduction](https://github.com/Berkeley-MDes/tdf-fa23-equilet/blob/main/project_demonstrables/particle_workbench/publish_subscribe/README.md)
+  - **Description:** Get your clouds dirty with Particle.io's publish/subscribe model
+  - **Download** associated files [here](https://github.com/Berkeley-MDes/desinv-202/releases/download/1.4.6/publish_subscribe.zip)
 ---
 
 #### [Publish & Subscribe](https://github.com/loopstick/Photon2_Tutorial/blob/main/Particle_PublishSubscribe/readme.md)
