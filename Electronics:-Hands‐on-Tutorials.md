@@ -32,6 +32,3 @@
   - **Description:** Get your clouds dirty with Particle.io's publish/subscribe model
   - **Download** associated files [here](https://github.com/Berkeley-MDes/desinv-202/releases/download/1.4.6/publish_subscribe.zip)
 ---
-
-#### [Publish & Subscribe](https://github.com/loopstick/Photon2_Tutorial/blob/main/Particle_PublishSubscribe/readme.md)
-  - **Description:** a very basic publish + subscribe demonstration using 2 photons claimed on the same account.
