@@ -1,5 +1,7 @@
 AEIOUH | [1](https://www.linkedin.com/pulse/aeiou-handy-heuristic-framework-document-experiences-enrique-von-rohr/) [2](https://openpracticelibrary.com/practice/aeiou-observation-framework/)
 
+[Actuator](https://en.wikipedia.org/wiki/Actuator)
+
 [Big Data](https://en.wikipedia.org/wiki/Big_data)
 
 [Constraint-Driven Design](https://www.ifte.de/mitarbeiter/lienig/analogBook_chapter_7_pp271.pdf)
@@ -43,6 +45,8 @@ AEIOUH | [1](https://www.linkedin.com/pulse/aeiou-handy-heuristic-framework-docu
 [Reference Design](https://en.wikipedia.org/wiki/Reference_design)
 
 Rule-Based Design | [1](https://en.wikipedia.org/wiki/Rule-based_system) [2](https://ftacademy.org/files/archive/misc/OUNL_sf.net_Rule_Based_Design.pdf)
+
+[Sensor](https://en.wikipedia.org/wiki/Sensor)
 
 [Social Practice](https://en.wikipedia.org/wiki/Social_practice)
 
