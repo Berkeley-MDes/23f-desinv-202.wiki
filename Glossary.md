@@ -34,7 +34,13 @@ AEIOUH | [1](https://www.linkedin.com/pulse/aeiou-handy-heuristic-framework-docu
 
 [Human-Computer Interaction](https://en.wikipedia.org/wiki/Human%E2%80%93computer_interaction)
 
+[I2C / Inter-Integrated Circuit](https://en.wikipedia.org/wiki/I%C2%B2C)
+
+[IDE / Integrated Development Environment](https://en.wikipedia.org/wiki/Integrated_development_environment)
+
 [Interaction Design](https://en.wikipedia.org/wiki/Interaction_design)
+
+[LLM / Large Language Model](https://en.wikipedia.org/wiki/Large_language_model)
 
 [Product Design](https://en.wikipedia.org/wiki/Product_design)
 
@@ -53,6 +59,8 @@ Rule-Based Design | [1](https://en.wikipedia.org/wiki/Rule-based_system) [2](htt
 [Societal Impact](https://careerhub.students.duke.edu/blog/2021/09/03/social-impact-definition-and-why-is-social-impact-important/)
 
 [Speculative Design](https://en.wikipedia.org/wiki/Speculative_design)
+
+[SPI / Serial Peripheral Interface](https://en.wikipedia.org/wiki/Serial_Peripheral_Interface)
 
 [Sustainable Design](https://en.wikipedia.org/wiki/Sustainable_design)
 
