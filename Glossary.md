@@ -40,6 +40,8 @@ AEIOUH | [1](https://www.linkedin.com/pulse/aeiou-handy-heuristic-framework-docu
 
 [IDE / Integrated Development Environment](https://en.wikipedia.org/wiki/Integrated_development_environment)
 
+[Ideation](https://en.wikipedia.org/wiki/Ideation_(creative_process))
+
 [Interaction Design](https://en.wikipedia.org/wiki/Interaction_design)
 
 [LLM / Large Language Model](https://en.wikipedia.org/wiki/Large_language_model)
