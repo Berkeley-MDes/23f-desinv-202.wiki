@@ -22,6 +22,8 @@ AEIOUH | [1](https://www.linkedin.com/pulse/aeiou-handy-heuristic-framework-docu
 
 [Digital Prototyping](https://en.wikipedia.org/wiki/Digital_prototyping)
 
+[Electronic Component](https://en.wikipedia.org/wiki/Electronic_component)
+
 [Environmental Design](https://en.wikipedia.org/wiki/Environmental_design)
 
 [Fabrication](https://en.wikipedia.org/wiki/Manufacturing)
