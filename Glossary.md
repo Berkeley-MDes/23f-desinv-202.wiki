@@ -42,6 +42,8 @@ AEIOUH | [1](https://www.linkedin.com/pulse/aeiou-handy-heuristic-framework-docu
 
 [LLM / Large Language Model](https://en.wikipedia.org/wiki/Large_language_model)
 
+[Microcontroller](https://en.wikipedia.org/wiki/Microcontroller)
+
 [Product Design](https://en.wikipedia.org/wiki/Product_design)
 
 [Rapid Prototyping](https://en.wikipedia.org/wiki/Digital_prototyping)
