@@ -10,6 +10,8 @@ AEIOUH | [1](https://www.linkedin.com/pulse/aeiou-handy-heuristic-framework-docu
 
 [Data Lake](https://en.wikipedia.org/wiki/Data_lake)
 
+[Data Type](https://en.wikipedia.org/wiki/Data_type)
+
 [Design](https://en.wikipedia.org/wiki/Design)
 
 [Designer](https://en.wikipedia.org/wiki/Designer)
