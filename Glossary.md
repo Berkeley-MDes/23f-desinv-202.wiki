@@ -36,6 +36,8 @@ AEIOUH | [1](https://www.linkedin.com/pulse/aeiou-handy-heuristic-framework-docu
 
 [Rapid Prototyping](https://en.wikipedia.org/wiki/Digital_prototyping)
 
+[REPL / Read-Eval-Print-Loop](https://en.wikipedia.org/wiki/Read%E2%80%93eval%E2%80%93print_loop)
+
 [Reference Design](https://en.wikipedia.org/wiki/Reference_design)
 
 Rule-Based Design | [1](https://en.wikipedia.org/wiki/Rule-based_system) [2](https://ftacademy.org/files/archive/misc/OUNL_sf.net_Rule_Based_Design.pdf)
