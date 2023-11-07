@@ -33,7 +33,7 @@
   - **Download** associated files [here](https://github.com/Berkeley-MDes/desinv-202/releases/download/1.4.6/publish_subscribe.zip)
 ---
 
-### General software links
+## General software links
 
 **general coding practice**
 
@@ -82,7 +82,7 @@
 
 ---
 
-### General hardware links
+## General hardware links
 
 **General hardware practice**
 
@@ -104,9 +104,9 @@
 - random nerd tutorial [link](https://randomnerdtutorials.com/complete-guide-for-dht11dht22-humidity-and-temperature-sensor-with-arduino/)
 - particle library [link](https://docs.particle.io/reference/device-os/libraries/a/Adafruit_DHT_Particle/)
 
-**thermistor**
+**Thermistor**
 
-- thermistor temp [link](https://www.circuitbasics.com/arduino-thermistor-temperature-sensor-tutorial/)
+- Thermistor temp [link](https://www.circuitbasics.com/arduino-thermistor-temperature-sensor-tutorial/)
 
 **music-maker featherwing**
 
@@ -175,7 +175,7 @@
 
 ---
 
-### platforms 
+## Platforms 
 
 **edge impulse information**
 
@@ -190,7 +190,7 @@
 - adding sight to sensors [link](https://docs.edgeimpulse.com/docs/tutorials/end-to-end-tutorials/image-classification)
 - sensor fusion [link](https://docs.edgeimpulse.com/docs/tutorials/end-to-end-tutorials/sensor-fusion)
 
-**particle**
+**Particle.io**
 
 - particle.io serial log handlers [link](https://docs.particle.io/reference/device-os/api/logging/log-handlers/#community-log-handlers)
 - particle.io softserial [link](https://docs.particle.io/reference/device-os/libraries/p/ParticleSoftSerial/)
