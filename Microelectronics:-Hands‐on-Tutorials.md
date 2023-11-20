@@ -66,6 +66,7 @@
 - rikkas7 openProce55ing demo [link](https://openprocessing.org/sketch/1976325)
 - rikkas7 associated tutorial [link](https://github.com/rickkas7/particle-processing-rk)
 - p5 particle sketch in the cloud [link](https://github.com/alblaine/particle-photon-P5-example/tree/master)
+- integrate p5js into your web page [link](https://www.codecademy.com/learn/learn-p5js/modules/p5js-introduction-to-creative-coding/cheatsheet)
 
 **multiple serial objects**
 
